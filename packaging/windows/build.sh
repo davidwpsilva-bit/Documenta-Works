@@ -7,8 +7,9 @@ if [[ $# != 2 ]]; then
 fi
 
 source_dir=$(cd "$(dirname "$0")" && pwd)
-version=0.7.5
-backend_version=0.7.5
+version="${VERSION:-0.7.5}"
+backend_version="${BACKEND_VERSION:-$version}"
+company_name="${COMPANY_NAME:-Dati Tecnologia}"
 electron_version=45.4.1
 python_version=3.12.10
 bundle=$(realpath "$1")
@@ -17,6 +18,11 @@ output=$(realpath "$2")
 work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
 cd "$work"
+
+sign_cmd="${SIGN_CMD:-}"
+if [[ -z "$sign_cmd" && ( -n "${SIGN_PFX:-}" || -n "${SIGN_CUSTOM_CMD:-}" ) ]]; then
+    sign_cmd="bash \"$source_dir/sign-file.sh\""
+fi
 
 electron_archive="electron-v$electron_version-win32-x64.zip"
 electron_release="https://github.com/electron/electron/releases/download/v$electron_version"
@@ -43,6 +49,26 @@ python3 -m pip --isolated install --disable-pip-version-check --only-binary=:all
     --target app/resources/python/Lib/site-packages "./$wheel" \
     'colorama>=0.3.4' 'pywin32>=310' 'pywin32-ctypes>=0.2.0' 'win32-setctime>=1.0.0' 'pypdf==7.1.1'
 
+if [[ -n "$sign_cmd" && "${SIGN_UNSIGNED_PYTHON_BINARIES:-1}" != "0" ]]; then
+    while IFS= read -r -d '' bin_file; do
+        if command -v osslsigncode >/dev/null 2>&1 && osslsigncode verify -in "$bin_file" >/dev/null 2>&1; then
+            continue
+        fi
+        eval "$sign_cmd \"\$bin_file\""
+    done < <(find app/resources/python/Lib/site-packages -type f \( -iname '*.pyd' -o -iname '*.dll' \) -print0)
+fi
+
 (cd app && zip -q -3 -r ../app.zip . -x '*/__pycache__/*' '*/__pycache__' '*.pyc')
-makensis "-DVERSION=$version" "-DAPP_ARCHIVE=$work/app.zip" \
-    "-DOUTPUT=$output/Documenta-Works-$version-Windows-x64.exe" "$source_dir/installer.nsi"
+
+nsis_args=(
+    "-DVERSION=$version"
+    "-DCOMPANY_NAME=$company_name"
+    "-DAPP_ARCHIVE=$work/app.zip"
+    "-DOUTPUT=$output/Documenta-Works-$version-Windows-x64.exe"
+)
+if [[ -n "$sign_cmd" ]]; then
+    nsis_args+=("-DSIGN_CMD=$sign_cmd")
+fi
+
+makensis "${nsis_args[@]}" "$source_dir/installer.nsi"
+(cd "$output" && sha256sum "Documenta-Works-$version-Windows-x64.exe" > "Documenta-Works-$version-Windows-x64.exe.sha256")

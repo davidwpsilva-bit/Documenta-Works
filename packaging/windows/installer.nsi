@@ -1,4 +1,11 @@
 Unicode true
+!ifndef COMPANY_NAME
+  !define COMPANY_NAME "Dati Tecnologia"
+!endif
+!ifndef FILE_VERSION
+  !define FILE_VERSION "${VERSION}.0"
+!endif
+
 Name "Documenta Works"
 Icon "../assets/documenta-works.ico"
 UninstallIcon "../assets/documenta-works.ico"
@@ -9,6 +16,21 @@ AutoCloseWindow true
 SetCompressor /FINAL zlib
 SetCompress off
 SetDatablockOptimize off
+
+VIProductVersion "${FILE_VERSION}"
+VIFileVersion "${FILE_VERSION}"
+VIAddVersionKey "ProductName" "Documenta Works"
+VIAddVersionKey "CompanyName" "${COMPANY_NAME}"
+VIAddVersionKey "FileDescription" "Instalador do Documenta Works Desktop"
+VIAddVersionKey "FileVersion" "${VERSION}"
+VIAddVersionKey "ProductVersion" "${VERSION}"
+VIAddVersionKey "LegalCopyright" "© ${COMPANY_NAME}"
+VIAddVersionKey "OriginalFilename" "Documenta-Works-${VERSION}-Windows-x64.exe"
+
+!ifdef SIGN_CMD
+  !uninstfinalize '${SIGN_CMD} "%1"' = 0
+  !finalize '${SIGN_CMD} "%1"' = 0
+!endif
 
 !include "x64.nsh"
 !include "FileFunc.nsh"
@@ -174,6 +196,7 @@ Section "Documenta Works"
   CreateShortcut "$SMPROGRAMS\Documenta Works.lnk" "$INSTDIR\Documenta Works.exe" "" "$INSTDIR\resources\app\documenta-works.ico"
   CreateShortcut "$DESKTOP\Documenta Works.lnk" "$INSTDIR\Documenta Works.exe" "" "$INSTDIR\resources\app\documenta-works.ico"
   WriteRegStr HKCU "${UNINSTALL_KEY}" "DisplayName" "Documenta Works"
+  WriteRegStr HKCU "${UNINSTALL_KEY}" "Publisher" "${COMPANY_NAME}"
   WriteRegStr HKCU "${UNINSTALL_KEY}" "DisplayVersion" "${VERSION}"
   WriteRegStr HKCU "${UNINSTALL_KEY}" "InstallLocation" "$INSTDIR"
   WriteRegStr HKCU "${UNINSTALL_KEY}" "UninstallString" '"$INSTDIR\Desinstalar.exe"'
