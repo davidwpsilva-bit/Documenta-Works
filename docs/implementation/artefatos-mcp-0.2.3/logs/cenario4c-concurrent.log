@@ -1,0 +1,6 @@
+Documenta Works — instalação por usuário, sem administrador. Somente metadados do Drive; nenhuma movimentação. Use apenas bundle cuja origem foi aprovada pela TI.
+Runtime: /tmp/dw teste acentuação 6Agcy9/HOME simultâneo/.local/share/documenta-works/runtimes/0.2.3
+Configuração: /tmp/dw teste acentuação 6Agcy9/HOME simultâneo/.config/documenta-works
+Lançador: /tmp/dw teste acentuação 6Agcy9/HOME simultâneo/.local/bin/documenta-works
+A instalação criará uma virtualenv e instalará dependências fixadas via PyPI HTTPS. Nenhuma dependência do sistema/Kiro será instalada silenciosamente.
+Autoriza preparar esses componentes? [s/N]: Instalação não concluída: Outra instalação está em andamento; se interrompida, solicite revisão do lock à TI.

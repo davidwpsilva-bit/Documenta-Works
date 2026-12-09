@@ -1,0 +1,35 @@
+{
+  "platform": "WSL2/Linux; native Windows not tested",
+  "temporaryHome": "/tmp/dw validação 024 s9andznj/Usuário com espaços",
+  "oauth": false,
+  "modelSession": false,
+  "cases": {
+    "01-baseline-real-023": {
+      "exit": 130,
+      "expected": 130
+    },
+    "02-real-update-024": {
+      "exit": 0,
+      "expected": 0
+    },
+    "03-real-same-version": {
+      "exit": 0,
+      "expected": 0
+    },
+    "04-real-incompatible-kiro": {
+      "exit": 2,
+      "expected": 2
+    },
+    "05-real-pip-failure-cleanup": {
+      "exit": 1,
+      "expected": 1,
+      "priorInstallation": "synthetic; pip failure real",
+      "orphanRuntimes": 0
+    },
+    "06-mcp-stdio": {
+      "exit": 0,
+      "ok": true,
+      "modelSession": false
+    }
+  }
+}

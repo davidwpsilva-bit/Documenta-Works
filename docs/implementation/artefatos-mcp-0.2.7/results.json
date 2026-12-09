@@ -1,0 +1,12 @@
+{
+  "version": "0.2.7",
+  "updateExit": 0,
+  "expiredCompletedDeleted": true,
+  "recentPreserved": true,
+  "startedPreserved": true,
+  "otherAppFilePreserved": true,
+  "contextAndInventoryPreserved": true,
+  "oauth": false,
+  "modelSession": false,
+  "platform": "WSL2; all records synthetic"
+}

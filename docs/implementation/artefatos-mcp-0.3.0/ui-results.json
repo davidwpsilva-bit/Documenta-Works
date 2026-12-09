@@ -1,0 +1,13 @@
+{
+  "version": "0.3.0",
+  "resumePage": "real headless Chromium/WSL",
+  "savedDateVisible": true,
+  "setupCollapsed": true,
+  "changeConnectionOpens": true,
+  "refreshRequiresValidation": true,
+  "privateMetadataNotRendered": true,
+  "mobileNoHorizontalOverflow": true,
+  "pageErrors": [],
+  "googleCalled": false,
+  "nativeWindows": false
+}

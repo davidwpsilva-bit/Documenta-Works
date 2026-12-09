@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#080a1c">
+  <title>Smart Folder // ACP</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#analisar">Ir para a análise</a>
+
+  <!-- Camada de fundo: aurora iridescente + grão. Puramente decorativa. -->
+  <div class="aurora" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+    <span class="grain"></span>
+  </div>
+
+  <header class="dock-wrap">
+    <nav class="dock glass" aria-label="Navegação principal">
+      <a class="brand" href="#analisar" aria-label="Smart Folder, início">
+        <span class="brand-orb" aria-hidden="true"></span>
+        <span class="brand-text">Smart Folder <b>// ACP</b></span>
+      </a>
+      <div class="dock-links">
+        <a href="#analisar">Analisar</a>
+        <a href="#fluxo">Fluxo</a>
+        <a href="#historico">Histórico</a>
+      </div>
+      <span class="connection"><i aria-hidden="true"></i>Servidor local</span>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="analisar">
+      <div class="hero-copy">
+        <span class="eyebrow"><svg class="spark" aria-hidden="true"><use href="#i-sparkle-iris"/></svg>Organização segura via ACP</span>
+        <h1>Organize com controle.<br><em>Veja cada decisão.</em></h1>
+        <p class="lede">O Kiro propõe. O Smart Folder valida. Você revisa antes de qualquer arquivo ser movido.</p>
+        <ul class="trust-row">
+          <li><span class="trust-icon t-violet"><svg aria-hidden="true"><use href="#i-eye"/></svg></span><div><b>Somente metadados</b><small>Conteúdo nunca sai da máquina</small></div></li>
+          <li><span class="trust-icon t-mint"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><div><b>Zero overwrite</b><small>Conflitos são bloqueados</small></div></li>
+          <li><span class="trust-icon t-pink"><svg aria-hidden="true"><use href="#i-hand"/></svg></span><div><b>Aprovação humana</b><small>Você decide cada arquivo</small></div></li>
+        </ul>
+      </div>
+
+      <div class="hero-stage">
+        <div class="stage-decor" aria-hidden="true">
+          <span class="orb"></span>
+          <span class="ring"></span>
+          <svg class="sparkle s1"><use href="#i-sparkle-iris"/></svg>
+          <svg class="sparkle s2"><use href="#i-sparkle-iris"/></svg>
+          <svg class="sparkle s3"><use href="#i-sparkle-iris"/></svg>
+          <div class="float-chip glass-lite c1"><span class="ftype doc">pdf</span><span>relatorio-q3.pdf</span><svg><use href="#i-arrow"/></svg><b>Documentos</b></div>
+          <div class="float-chip glass-lite c2"><span class="ftype img">jpg</span><span>praia.jpg</span><svg><use href="#i-arrow"/></svg><b>Imagens</b></div>
+        </div>
+
+        <form id="analyze-form" class="composer glass">
+          <div class="composer-head">
+            <span class="app-icon" aria-hidden="true"><svg><use href="#i-folder"/></svg></span>
+            <div><strong>Nova análise</strong><small>Escolha a pasta e o modo de organização</small></div>
+            <span class="chip chip-safe"><svg aria-hidden="true"><use href="#i-lock"/></svg>Read-only</span>
+          </div>
+
+          <label for="path" class="field-label">Pasta que será analisada</label>
+          <div class="path-field">
+            <svg class="path-icon" aria-hidden="true"><use href="#i-folder"/></svg>
+            <input id="path" name="path" value="demo" autocomplete="off" spellcheck="false" required>
+            <button type="button" id="browse-button" class="btn btn-glass btn-sm">Selecionar pasta</button>
+          </div>
+
+          <div class="mode-row" role="radiogroup" aria-label="Modo de organização">
+            <label class="mode-tile">
+              <input type="radio" name="mode" value="smart" checked>
+              <span class="mode-card">
+                <span class="mode-art art-smart" aria-hidden="true"><span class="mini-orb"></span><svg><use href="#i-sparkle"/></svg></span>
+                <span class="mode-text"><b>Inteligente</b><small>Kiro analisa nomes e contexto via ACP</small></span>
+                <span class="mode-check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>
+              </span>
+            </label>
+            <label class="mode-tile">
+              <input type="radio" name="mode" value="simple">
+              <span class="mode-card">
+                <span class="mode-art art-simple" aria-hidden="true"><i class="doc"></i><i class="img"></i><i class="sheet"></i><i class="archive"></i></span>
+                <span class="mode-text"><b>Por tipo</b><small>Regras locais, sem iniciar IA</small></span>
+                <span class="mode-check" aria-hidden="true"><svg><use href="#i-check"/></svg></span>
+              </span>
+            </label>
+          </div>
+
+          <button type="submit" id="analyze-button" class="btn btn-primary btn-lg">
+            <svg aria-hidden="true"><use href="#i-sparkle"/></svg><span class="btn-label">Analisar pasta</span>
+          </button>
+
+          <p class="safety-note"><svg aria-hidden="true"><use href="#i-shield"/></svg>A análise envia apenas metadados e nunca move arquivos.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FLUXO: reflete eventos reais da tarefa atual -->
+    <section class="section flow" id="fluxo" aria-labelledby="flow-title">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow"><svg class="spark" aria-hidden="true"><use href="#i-sparkle-iris"/></svg>Fluxo</span>
+          <h2 id="flow-title">Cada etapa, visível.</h2>
+          <p>O progresso abaixo acompanha os eventos reais da tarefa em andamento.</p>
+        </div>
+      </div>
+      <ol id="pipeline" class="pipeline" data-mode="smart">
+        <li data-step="scan">
+          <span class="step-orb"><svg aria-hidden="true"><use href="#i-scan"/></svg></span>
+          <span class="step-num">01</span>
+          <b>Escanear</b><small>Lê apenas nomes, tamanhos e datas</small>
+          <i class="step-state">Aguardando</i>
+        </li>
+        <li data-step="propose">
+          <span class="step-orb"><svg aria-hidden="true"><use href="#i-sparkle"/></svg></span>
+          <span class="step-num">02</span>
+          <b class="propose-label">Kiro propõe</b><small class="propose-copy">Sugestões semânticas via ACP</small>
+          <i class="step-state">Aguardando</i>
+        </li>
+        <li data-step="validate">
+          <span class="step-orb"><svg aria-hidden="true"><use href="#i-shield"/></svg></span>
+          <span class="step-num">03</span>
+          <b>Validar</b><small>Bloqueia conflitos, symlinks e saída da raiz</small>
+          <i class="step-state">Aguardando</i>
+        </li>
+        <li data-step="approve">
+          <span class="step-orb"><svg aria-hidden="true"><use href="#i-hand"/></svg></span>
+          <span class="step-num">04</span>
+          <b>Você aprova</b><small>Nada é movido sem o seu aceite</small>
+          <i class="step-state">Aguardando</i>
+        </li>
+        <li data-step="organize">
+          <span class="step-orb"><svg aria-hidden="true"><use href="#i-layers"/></svg></span>
+          <span class="step-num">05</span>
+          <b>Organizar</b><small>Somente criar pastas e mover</small>
+          <i class="step-state">Aguardando</i>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ATIVIDADE -->
+    <section id="task-section" class="section task-section hidden" aria-live="polite">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow"><svg class="spark" aria-hidden="true"><use href="#i-sparkle-iris"/></svg>Atividade</span>
+          <h2 id="task-title">Analisando estrutura</h2>
+          <p id="task-subtitle" class="path-text">Preparando a tarefa…</p>
+        </div>
+        <div id="task-status" class="status running"><span></span>Em andamento</div>
+      </div>
+      <div class="task-layout">
+        <div class="activity-panel glass">
+          <div class="panel-head">
+            <h3><svg aria-hidden="true"><use href="#i-pulse"/></svg>Atividade em tempo real</h3>
+            <span id="event-count" class="chip">0 eventos</span>
+          </div>
+          <ol id="events" class="events"></ol>
+        </div>
+        <aside class="task-side">
+          <dl id="summary" class="metrics">
+            <div class="metric"><dt>Arquivos</dt><dd>—</dd></div>
+            <div class="metric"><dt>Operações</dt><dd>—</dd></div>
+            <div class="metric"><dt>Modo</dt><dd>—</dd></div>
+          </dl>
+          <button id="cancel-button" class="btn btn-ghost hidden">Cancelar análise</button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ERRO -->
+    <section id="error-panel" class="notice-card error-panel glass hidden" role="alert">
+      <div class="notice-orb"><svg aria-hidden="true"><use href="#i-alert"/></svg></div>
+      <div>
+        <h2>Não foi possível concluir a tarefa</h2>
+        <p id="error-message"></p>
+        <small id="error-recovery"></small>
+      </div>
+      <button id="retry-button" class="btn btn-glass">Tentar novamente</button>
+    </section>
+
+    <!-- PLANO -->
+    <section id="plan-section" class="section plan-section hidden">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow"><svg class="spark" aria-hidden="true"><use href="#i-sparkle-iris"/></svg>Revisão</span>
+          <h2>Plano pronto para sua revisão</h2>
+          <p>Nada foi movido. Confira cada destino antes de confirmar.</p>
+        </div>
+        <div id="plan-stats" class="plan-stats"></div>
+      </div>
+      <div id="plan-distribution" class="distribution glass-lite"></div>
+      <div class="selection-summary" id="selection-summary" aria-live="polite"></div>
+      <div class="table-wrap glass">
+        <table>
+          <thead>
+            <tr><th>Decisão</th><th>Estado</th><th>Arquivo atual</th><th>Novo destino</th><th>Confiança</th><th>Motivo</th></tr>
+          </thead>
+          <tbody id="plan-body"></tbody>
+        </table>
+      </div>
+      <div class="approval glass">
+        <label class="approval-check">
+          <input type="checkbox" id="confirm-check">
+          <span>Revisei as escolhas acima e autorizo apenas os arquivos marcados como “Será movido”.</span>
+        </label>
+        <button id="execute-button" class="btn btn-primary" disabled><svg aria-hidden="true"><use href="#i-check"/></svg><span class="btn-label">Aplicar organização</span></button>
+      </div>
+    </section>
+
+    <!-- RESULTADO -->
+    <section id="result-section" class="notice-card result-section glass hidden">
+      <div class="notice-orb"><svg aria-hidden="true"><use href="#i-check"/></svg></div>
+      <div class="result-body">
+        <h2>Organização concluída</h2>
+        <p id="result-copy"></p>
+        <div id="result-metrics" class="result-metrics"></div>
+      </div>
+      <button id="new-button" class="btn btn-glass">Nova análise</button>
+    </section>
+
+    <!-- HISTÓRICO -->
+    <section class="section recent" id="historico">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow"><svg class="spark" aria-hidden="true"><use href="#i-sparkle-iris"/></svg>Histórico</span>
+          <h2>Tarefas recentes</h2>
+        </div>
+        <button id="refresh-history" class="btn btn-glass btn-sm"><svg aria-hidden="true"><use href="#i-refresh"/></svg>Atualizar</button>
+      </div>
+      <div id="history" class="history"><p class="empty">Nenhuma tarefa concluída nesta máquina.</p></div>
+    </section>
+  </main>
+
+  <!-- SELETOR DE PASTAS -->
+  <dialog id="folder-dialog" aria-labelledby="folder-title">
+    <form method="dialog" class="folder-picker glass">
+      <span class="sheet-grabber" aria-hidden="true"></span>
+      <header>
+        <div><h2 id="folder-title">Selecionar pasta</h2><p>Navegue pelas pastas disponíveis nesta máquina.</p></div>
+        <button value="cancel" class="dialog-close" aria-label="Fechar seletor"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+      </header>
+      <div class="folder-toolbar">
+        <button type="button" id="folder-back" class="btn btn-glass btn-sm"><svg aria-hidden="true"><use href="#i-chevron-left"/></svg>Voltar</button>
+        <button type="button" id="folder-home" class="btn btn-glass btn-sm"><svg aria-hidden="true"><use href="#i-home"/></svg>Pasta pessoal</button>
+        <label class="toggle"><input type="checkbox" id="show-hidden"><span class="toggle-track" aria-hidden="true"></span>Mostrar ocultas</label>
+      </div>
+      <div class="current-path"><span>Pasta atual</span><code id="current-folder">—</code></div>
+      <div id="folder-error" class="folder-error hidden" role="alert"></div>
+      <div id="folder-loading" class="folder-loading hidden"><span></span>Carregando pastas…</div>
+      <ul id="folder-list" class="folder-list" aria-label="Pastas disponíveis"></ul>
+      <footer>
+        <button value="cancel" class="btn btn-ghost dialog-cancel">Cancelar</button>
+        <button type="button" id="select-current" class="btn btn-primary">Selecionar esta pasta</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <footer class="site-footer">
+    <span><svg class="spark" aria-hidden="true"><use href="#i-sparkle-iris"/></svg>Read-only durante análise</span>
+    <span>Sem overwrite · sem exclusão · raiz controlada</span>
+  </footer>
+
+  <!-- Ícones -->
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="g-iris" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#b8f3ff"/><stop offset=".5" stop-color="#d6c4ff"/><stop offset="1" stop-color="#ffc2ec"/>
+      </linearGradient>
+      <symbol id="i-sparkle" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1.5c.7 5.6 4.9 9.8 10.5 10.5-5.6.7-9.8 4.9-10.5 10.5C11.3 16.9 7.1 12.7 1.5 12 7.1 11.3 11.3 7.1 12 1.5Z"/></symbol>
+      <symbol id="i-sparkle-iris" viewBox="0 0 24 24"><path fill="url(#g-iris)" stroke="none" d="M12 1.5c.7 5.6 4.9 9.8 10.5 10.5-5.6.7-9.8 4.9-10.5 10.5C11.3 16.9 7.1 12.7 1.5 12 7.1 11.3 11.3 7.1 12 1.5Z"/></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7.5a2 2 0 0 1 2-2h4l2 2.2h7a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V7.5Z"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.2c0 4.6 3.2 8.8 7.5 9.8 4.3-1 7.5-5.2 7.5-9.8V6L12 3Z"/><path d="m8.8 12.2 2.2 2.2 4.3-4.6"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1V4a1.5 1.5 0 0 1 3 0v6m0 0V5.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.6a6 6 0 0 1-4.6-2.2L3.6 15.9a1.5 1.5 0 0 1 2.3-2L8 16v-5"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+      <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M4 12h16"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 8v5m0 3.5v.01"/><path d="M10.3 3.9 2.6 17.5A2 2 0 0 0 4.3 20.5h15.4a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5v.01"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-5-5 5 5-5 5"/></symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-6H9v6H5.5A1.5 1.5 0 0 1 4 19v-8.5Z"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 8.5A7 7 0 0 1 18.6 9.5M17.9 15.5A7 7 0 0 1 5.4 14.5"/></symbol>
+      <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-dot" viewBox="0 0 24 24"><circle fill="currentColor" stroke="none" cx="12" cy="12" r="3.5"/></symbol>
+    </defs>
+  </svg>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

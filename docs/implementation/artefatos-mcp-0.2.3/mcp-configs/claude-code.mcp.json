@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "documenta_works": {
+      "command": "/tmp/dw teste acentuação 6Agcy9/HOME atualização/.local/share/documenta-works/runtimes/0.2.3-zcwqw4pq/bin/python",
+      "args": [
+        "-I",
+        "-m",
+        "documenta_works.bootstrap",
+        "mcp",
+        "--config",
+        "/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/config.json"
+      ]
+    }
+  }
+}

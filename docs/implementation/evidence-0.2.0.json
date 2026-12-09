@@ -1,0 +1,28 @@
+{
+  "isolatedImport": "/tmp/dw-clean-home-zt41garn/Usuário Teste/.local/share/documenta-works/runtimes/0.2.0-r8f2x5h9/lib/python3.12/site-packages/documenta_works/__init__.py",
+  "syntheticSearch": true,
+  "mcp": {
+    "ok": true,
+    "message": "MCP stdio: três ferramentas de leitura descobertas, sem chamar modelo."
+  },
+  "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "realGoogleOAuth": false,
+  "realVault": false,
+  "realModelSession": false,
+  "kiroProfileSchemaAndWorkspaceDiscovery": "2.20.1 / v2 / passed (current user login; profile only in temporary workspace)",
+  "installer": "Components installed into temporary HOME; wizard cancelled at stage 1, exit 130 as intended",
+  "pytest": {
+    "passed": 211,
+    "failed": 0,
+    "seconds": 18.98,
+    "fullSuite": true
+  },
+  "lint": "ruff check passed",
+  "wheelSha256": "9d16bf3f1f6e480ddd7c1e2b22db98d0e902088b13677a96a5dcdf5f1f97d656",
+  "finalBundleRepeatedInstall": {
+    "passed": true,
+    "previousRuntimePreserved": true,
+    "noLoginOrModel": true
+  }
+}

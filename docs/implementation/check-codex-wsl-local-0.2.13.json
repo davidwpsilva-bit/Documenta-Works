@@ -1,0 +1,23 @@
+{
+  "platform": "wsl",
+  "architecture": "x86_64",
+  "python_version": "3.12.3",
+  "assistant": "codex",
+  "assistant_version": "0.167.0",
+  "assistant_mode": "cli",
+  "diagnostics": {
+    "native": {
+      "status": "available",
+      "exitCode": 0
+    },
+    "desktop": "not_checked",
+    "wsl": {
+      "status": "not_checked",
+      "installations": []
+    }
+  },
+  "kiro_version": null,
+  "engine": null,
+  "blockers": [],
+  "platformHomologated": false
+}

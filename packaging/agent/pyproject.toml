@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "documenta-works"
+version = "0.7.5"
+description = "Documenta Works search and read-only Google Docs context agent"
+requires-python = ">=3.12"
+dependencies = ["mcp==1.30.0", "google-auth-oauthlib==1.2.4", "google-auth==2.62.1", "keyring==25.7.0", "cryptography==46.0.3", "fastembed==0.7.4", "agent-client-protocol==0.11.1", "pypdf==7.1.1"]
+
+[project.optional-dependencies]
+dev = ["ruff==0.15.0"]
+
+[project.scripts]
+documenta-works = "documenta_works.bootstrap:main"
+documenta-works-mcp = "documenta_works.bootstrap:mcp_main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["documenta_works", "documenta_works.*"]
+exclude = ["smart_folder", "smart_folder.*"]

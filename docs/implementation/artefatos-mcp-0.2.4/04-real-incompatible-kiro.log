@@ -1,0 +1,22 @@
+Documenta Works — instalação por usuário, sem administrador. Somente metadados do Drive; nenhuma movimentação. Use apenas bundle cuja origem foi aprovada pela TI.
+Runtime: /tmp/dw validação 024 s9andznj/Usuário com espaços/.local/share/documenta-works/runtimes/0.2.4
+Configuração: /tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-works
+Lançador: /tmp/dw validação 024 s9andznj/Usuário com espaços/.local/bin/documenta-works
+A instalação criará uma virtualenv e instalará dependências fixadas via PyPI HTTPS. Nenhuma dependência do sistema/Kiro será instalada silenciosamente.
+Autoriza preparar esses componentes? [s/N]: Instalação 0.2.4 detectada. Atualização para 0.2.4; conta e inventário serão preservados.
+Esta versão já está instalada. Apenas as integrações serão verificadas; sem pip ou novo login.
+{
+  "prepared": {},
+  "missing": [
+    "codex",
+    "claude-code"
+  ],
+  "errors": {
+    "kiro": "Configuração preservada; confira versão, permissões ou arquivos alterados."
+  },
+  "hostSessionVerified": false
+}
+Integração pendente (código 2). Confira as IAs detectadas e os erros acima. Workspaces já preparados foram preservados.
+Login Google e inventário exigem setup; nenhum aplicativo de IA foi baixado.
+Componentes prontos; integração pendente (código 2). Revise as IAs detectadas; configurações pessoais foram preservadas.
+

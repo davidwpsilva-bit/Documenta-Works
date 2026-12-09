@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "smart-folder-acp"
+version = "0.1.0"
+description = "Organizador seguro de pastas e cliente ACP do Kiro CLI"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "agent-client-protocol>=0.11,<0.12",
+  "textual>=6,<7",
+  "textual-image>=0.10,<0.13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "ruff==0.15.0"]
+
+[project.scripts]
+smart-folder = "smart_folder.cli:main"
+smart-folder-web = "smart_folder.web:main"
+smart-folder-dashboard = "smart_folder.dashboard:main"
+smart-folder-drive = "smart_folder.organizer_web:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/smart_folder", "src/documenta_works"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+
+[tool.ruff]
+required-version = "==0.15.0"
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = []

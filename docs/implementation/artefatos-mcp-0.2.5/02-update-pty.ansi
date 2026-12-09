@@ -1,0 +1,845 @@
+[?25l[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ ] 1. Verificar pacote e instalação                                                   |
+[2K|[ ] 2. Preparar ambiente Python                                                        |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 0/7 | Tempo 00:00                                                                |
+[2K|Aguardando autorização do usuário                                                      |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ ] 1. Verificar pacote e instalação                                                   |
+[2K|[ ] 2. Preparar ambiente Python                                                        |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 0/7 | Tempo 00:00                                                                |
+[2K|Documenta Works — instalação por usuário, sem administrador. Somente metadados do Drive|
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ ] 1. Verificar pacote e instalação                                                   |
+[2K|[ ] 2. Preparar ambiente Python                                                        |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 0/7 | Tempo 00:00                                                                |
+[2K|Runtime: /tmp/dw validação 024 s9andznj/Usuário com espaços/.local/share/documenta-work|
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ ] 1. Verificar pacote e instalação                                                   |
+[2K|[ ] 2. Preparar ambiente Python                                                        |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 0/7 | Tempo 00:00                                                                |
+[2K|A instalação criará uma virtualenv e instalará dependências fixadas via PyPI HTTPS. Nen|
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[?25hDocumenta Works — instalação por usuário, sem administrador. Somente metadados do Drive; nenhuma movimentação. Use apenas bundle cuja origem foi aprovada pela TI.
+Runtime: /tmp/dw validação 024 s9andznj/Usuário com espaços/.local/share/documenta-works/runtimes/0.2.5Configuração: /tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-worksLançador: /tmp/dw validação 024 s9andznj/Usuário com espaços/.local/bin/documenta-works
+A instalação criará uma virtualenv e instalará dependências fixadas via PyPI HTTPS. Nenhuma dependência do sistema/Kiro será instalada silenciosamente.
+Autoriza preparar esses componentes? [s/N]: s
+[?25l[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ ] 1. Verificar pacote e instalação                                                   |
+[2K|[ ] 2. Preparar ambiente Python                                                        |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 0/7 | Tempo 00:00                                                                |
+[2K|A instalação criará uma virtualenv e instalará dependências fixadas via PyPI HTTPS. Nen|
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ \ ] 1. Verificar pacote e instalação                                                 |
+[2K|[ ] 2. Preparar ambiente Python                                                        |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 1/7 | Tempo 00:00                                                                |
+[2K|Verificando pacote, versão e instalação existente...                                   |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ \ ] 1. Verificar pacote e instalação                                                 |
+[2K|[ ] 2. Preparar ambiente Python                                                        |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 1/7 | Tempo 00:00                                                                |
+[2K|Instalação 0.2.4 detectada. Atualização para 0.2.5; conta e inventário serão preservado|
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ \ ] 2. Preparar ambiente Python                                                      |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 2/7 | Tempo 00:00                                                                |
+[2K|Criando ambiente isolado. Aguarde...                                                   |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ | ] 2. Preparar ambiente Python                                                      |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 2/7 | Tempo 00:00                                                                |
+[2K|Criando ambiente isolado. Aguarde...                                                   |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ / ] 2. Preparar ambiente Python                                                      |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 2/7 | Tempo 00:00                                                                |
+[2K|Criando ambiente isolado. Aguarde...                                                   |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ - ] 2. Preparar ambiente Python                                                      |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 2/7 | Tempo 00:00                                                                |
+[2K|Criando ambiente isolado. Aguarde...                                                   |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ \ ] 2. Preparar ambiente Python                                                      |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 2/7 | Tempo 00:01                                                                |
+[2K|Criando ambiente isolado. Aguarde...                                                   |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ | ] 2. Preparar ambiente Python                                                      |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 2/7 | Tempo 00:01                                                                |
+[2K|Criando ambiente isolado. Aguarde...                                                   |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ / ] 2. Preparar ambiente Python                                                      |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 2/7 | Tempo 00:01                                                                |
+[2K|Criando ambiente isolado. Aguarde...                                                   |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ - ] 2. Preparar ambiente Python                                                      |
+[2K|[ ] 3. Instalar dependências                                                           |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 2/7 | Tempo 00:01                                                                |
+[2K|Criando ambiente isolado. Aguarde...                                                   |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ - ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:01                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ \ ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:02                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ | ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:02                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ / ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:02                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ - ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:02                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ \ ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:03                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ | ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:03                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ / ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:03                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ - ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:03                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ \ ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:04                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ | ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:04                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ / ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:04                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ - ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:04                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ \ ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:05                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ | ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:05                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ / ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:05                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ - ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:05                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ \ ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:06                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ | ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:06                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ / ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:06                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ - ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:06                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ \ ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:07                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ | ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:07                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ / ] 3. Instalar dependências                                                         |
+[2K|[ ] 4. Validar MCP                                                                     |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 3/7 | Tempo 00:07                                                                |
+[2K|Baixando e instalando dependências do PyPI. Aguarde...                                 |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ OK ] 3. Instalar dependências                                                        |
+[2K|[ - ] 4. Validar MCP                                                                   |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 4/7 | Tempo 00:07                                                                |
+[2K|Verificando inicialização e ferramentas MCP...                                         |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ OK ] 3. Instalar dependências                                                        |
+[2K|[ - ] 4. Validar MCP                                                                   |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 4/7 | Tempo 00:07                                                                |
+[2K|Verificando inicialização e ferramentas MCP...                                         |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ OK ] 3. Instalar dependências                                                        |
+[2K|[ \ ] 4. Validar MCP                                                                   |
+[2K|[ ] 5. Ativar versão                                                                   |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 4/7 | Tempo 00:08                                                                |
+[2K|Verificando inicialização e ferramentas MCP...                                         |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ OK ] 3. Instalar dependências                                                        |
+[2K|[ OK ] 4. Validar MCP                                                                  |
+[2K|[ \ ] 5. Ativar versão                                                                 |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 5/7 | Tempo 00:08                                                                |
+[2K|Ativando a versão validada; runtime anterior preservado...                             |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ OK ] 3. Instalar dependências                                                        |
+[2K|[ OK ] 4. Validar MCP                                                                  |
+[2K|[ \ ] 5. Ativar versão                                                                 |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 5/7 | Tempo 00:08                                                                |
+[2K|Componentes instalados. Adicione /tmp/dw validação 024 s9andznj/Usuário com espaços/.lo|
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ OK ] 3. Instalar dependências                                                        |
+[2K|[ OK ] 4. Validar MCP                                                                  |
+[2K|[ \ ] 5. Ativar versão                                                                 |
+[2K|[ ] 6. Configurar Kiro / Codex / Claude                                                |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 5/7 | Tempo 00:08                                                                |
+[2K|Detectando IAs instaladas e configurando workspaces MCP automaticamente...             |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ OK ] 3. Instalar dependências                                                        |
+[2K|[ OK ] 4. Validar MCP                                                                  |
+[2K|[ OK ] 5. Ativar versão                                                                |
+[2K|[ \ ] 6. Configurar Kiro / Codex / Claude                                              |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 6/7 | Tempo 00:08                                                                |
+[2K|Detectando e configurando as IAs instaladas...                                         |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[?25h{
+  "prepared": {
+    "kiro": {
+      "workspace": "/tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-works/workspace",
+      "mcpConfig": "/tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-works/workspace/.kiro/agents/documenta-works.json",
+      "status": "prepared"
+    },
+    "codex": {
+      "assistant": "codex",
+      "workspace": "/tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-works/workspace-codex",
+      "mcpConfig": "/tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-works/workspace-codex/.codex/config.toml",
+      "guide": "/tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-works/workspace-codex/GUIA-INSTALACAO.md",
+      "status": "prepared",
+      "hostSessionVerified": false
+    }
+  },
+  "missing": [
+    "claude-code"
+  ],
+  "errors": {},
+  "hostSessionVerified": false
+}
+MCP configurado nos workspaces listados. Abra sua IA nessa pasta e aprove a conexão no aplicativo.
+Login Google e inventário exigem setup; nenhum aplicativo de IA foi baixado.
+[?25l[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ OK ] 3. Instalar dependências                                                        |
+[2K|[ OK ] 4. Validar MCP                                                                  |
+[2K|[ OK ] 5. Ativar versão                                                                |
+[2K|[ \ ] 6. Configurar Kiro / Codex / Claude                                              |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 6/7 | Tempo 00:08                                                                |
+[2K|Detectando e configurando as IAs instaladas...                                         |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ OK ] 3. Instalar dependências                                                        |
+[2K|[ OK ] 4. Validar MCP                                                                  |
+[2K|[ OK ] 5. Ativar versão                                                                |
+[2K|[ \ ] 6. Configurar Kiro / Codex / Claude                                              |
+[2K|[ ] 7. Conectar Google Drive / orientar uso                                            |
+[2K|                                                                                       |
+[2K|Etapa 6/7 | Tempo 00:08                                                                |
+[2K|Componentes prontos; integrações preparadas. Aprove a conexão no aplicativo.           |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ OK ] 3. Instalar dependências                                                        |
+[2K|[ OK ] 4. Validar MCP                                                                  |
+[2K|[ OK ] 5. Ativar versão                                                                |
+[2K|[ \ ] 6. Configurar Kiro / Codex / Claude                                              |
+[2K|[ -- ] 7. Conectar Google Drive / orientar uso                                         |
+[2K|                                                                                       |
+[2K|Etapa 6/7 | Tempo 00:08                                                                |
+[2K|Componentes prontos; integrações preparadas. Aprove a conexão no aplicativo.           |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ OK ] 3. Instalar dependências                                                        |
+[2K|[ OK ] 4. Validar MCP                                                                  |
+[2K|[ OK ] 5. Ativar versão                                                                |
+[2K|[ \ ] 6. Configurar Kiro / Codex / Claude                                              |
+[2K|[ -- ] 7. Conectar Google Drive / orientar uso                                         |
+[2K|                                                                                       |
+[2K|Etapa 6/7 | Tempo 00:08                                                                |
+[2K|Componentes atualizados. Conta, credenciais e inventário preservados; setup não será re|
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[16F[2K+---------------------------------------------------------------------------------------+
+[2K|Documenta Works 0.2.5                                                                  |
+[2K|Instalação / atualização                                                               |
+[2K|                                                                                       |
+[2K|[ OK ] 1. Verificar pacote e instalação                                                |
+[2K|[ OK ] 2. Preparar ambiente Python                                                     |
+[2K|[ OK ] 3. Instalar dependências                                                        |
+[2K|[ OK ] 4. Validar MCP                                                                  |
+[2K|[ OK ] 5. Ativar versão                                                                |
+[2K|[ OK ] 6. Configurar Kiro / Codex / Claude                                             |
+[2K|[ -- ] 7. Conectar Google Drive / orientar uso                                         |
+[2K|                                                                                       |
+[2K|Etapa 6/7 | Tempo 00:08                                                                |
+[2K|Concluído. Confira os próximos passos e aprove o MCP na sua IA.                        |
+[2K|Ctrl+C cancela | progresso por etapas, sem percentual estimado                         |
+[2K+---------------------------------------------------------------------------------------+
+[?25h

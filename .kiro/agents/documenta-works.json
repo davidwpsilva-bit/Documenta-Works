@@ -1,0 +1,25 @@
+{
+  "name": "documenta-works",
+  "description": "Documenta Works — localiza documentos por cliente e tema com links e metadados do inventário local.",
+  "prompt": "file:///home/davidwp/smart-folder-local-only/config/kiro/documenta-works.md",
+  "mcpServers": {
+    "documenta_works": {
+      "command": "/home/davidwp/.local/share/obsidian-rag/.venv/bin/python",
+      "args": [
+        "-I",
+        "/home/davidwp/smart-folder-local-only/tools/documenta_works_mcp.py"
+      ],
+      "timeout": 15000,
+      "disabled": false
+    }
+  },
+  "includeMcpJson": false,
+  "tools": [
+    "@documenta_works"
+  ],
+  "allowedTools": [
+    "@documenta_works"
+  ],
+  "resources": [],
+  "welcomeMessage": "Documenta Works: localizo kickoff, assessments e documentos por cliente no inventário local. Retorno links, pasta e datas; não altero o Drive."
+}

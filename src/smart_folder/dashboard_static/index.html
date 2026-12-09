@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#080a1c">
+  <title>Clientes · Documenta Works</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/presentation.css">
+  <script src="/presentation.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Ir para os clientes</a>
+
+  <div class="aurora" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+  </div>
+
+  <div class="shell">
+    <aside class="sidebar glass" aria-label="Navegação principal">
+      <a class="brand" href="/" aria-label="Documenta Works, início">
+        <span class="brand-orb" aria-hidden="true"><span>d·w</span></span>
+        <span>documenta<strong>works</strong></span>
+      </a>
+      <nav id="modules" aria-label="Módulos de clientes">
+        <button class="nav-item selected" data-module="consolidated" aria-current="page"><svg aria-hidden="true"><use href="#layers"/></svg><span>Consolidado</span><span class="nav-count" id="count-consolidated">—</span></button>
+        <button class="nav-item" data-module="links"><svg aria-hidden="true"><use href="#shield"/></svg><span>Vinculações</span><span class="nav-count" id="count-links">—</span></button>
+        <button class="nav-item" data-module="rag-architecture"><svg aria-hidden="true"><use href="#network"/></svg><span>Arquiteturas RAG</span></button>
+        <button class="nav-item" data-module="analytics"><svg aria-hidden="true"><use href="#layers"/></svg><span>Painel documental</span></button>
+        <button class="nav-item" data-module="phase1-slides"><svg aria-hidden="true"><use href="#layers"/></svg><span>Apresentação · Etapa 1</span></button>
+        <button class="nav-item" data-module="execution-summary"><svg aria-hidden="true"><use href="#history"/></svg><span>Resumo das execuções</span><span class="nav-count">2</span></button>
+        <button class="nav-item" data-module="drive-history"><svg aria-hidden="true"><use href="#history"/></svg><span>Alterações no Drive</span><span class="nav-count" id="count-drive-history">—</span></button>
+        <div class="nav-divider">Fontes de dados</div>
+        <button class="nav-item" data-module="triskelion"><svg aria-hidden="true"><use href="#network"/></svg><span>Triskelion</span><span class="nav-count" id="count-triskelion">—</span></button>
+        <button class="nav-item" data-module="gdrive"><svg aria-hidden="true"><use href="#folder"/></svg><span>Google Drive</span><span class="nav-count" id="count-gdrive">—</span></button>
+        <button class="nav-item" data-module="tiflux"><svg aria-hidden="true"><use href="#ticket"/></svg><span>Tiflux</span><span class="nav-count" id="count-tiflux">—</span></button>
+      </nav>
+      <div class="sidebar-bottom"><svg aria-hidden="true"><use href="#shield"/></svg><div>Cadastros e organização<small>Drive: execução após aprovação</small></div></div>
+    </aside>
+
+    <div class="content">
+      <header class="topbar glass">
+        <div class="breadcrumb"><svg class="spark" aria-hidden="true"><use href="#sparkle"/></svg>Documenta Works<span>/</span><strong>Clientes</strong></div>
+        <span class="local-tag"><span class="dot"></span>Ambiente local</span>
+      </header>
+      <main id="main">
+        <div class="page-heading">
+          <div>
+            <span class="eyebrow"><svg class="spark" aria-hidden="true"><use href="#sparkle"/></svg>Sincronização multi-fonte</span>
+            <h1 id="module-title">Clientes, em uma só visão.</h1>
+            <p id="module-description">Cruze os cadastros e encontre as lacunas entre suas fontes.</p>
+          </div>
+          <button id="refresh" class="primary"><svg aria-hidden="true"><use href="#refresh-icon"/></svg><span>Atualizar APIs</span></button>
+        </div>
+
+        <section class="sources" aria-label="Estado das integrações" id="source-status"></section>
+        <div class="sync-line"><span id="sync-summary">Nenhuma consulta realizada nesta sessão.</span><span id="refresh-hint">Atualização manual · intervalo mínimo de 60 s</span></div>
+        <div id="notice" class="notice glass" role="status" aria-live="polite" hidden></div>
+
+        <section id="phase1-show" hidden aria-label="Apresentação das entregas da Etapa 1"></section>
+
+        <section class="registry glass" aria-label="Cadastros de clientes">
+          <div class="registry-heading">
+            <div><h2 id="table-title">Visão consolidada</h2><span id="result-total" class="total-tag">0 registros</span></div>
+            <button id="export" class="secondary" disabled><svg aria-hidden="true"><use href="#download"/></svg>Exportar CSV</button>
+          </div>
+          <div class="toolbar">
+            <label class="search"><svg aria-hidden="true"><use href="#search-icon"/></svg><input id="search" name="search" type="search" autocomplete="off" placeholder="Buscar cliente, CNPJ ou ID…" aria-label="Buscar cliente, CNPJ ou ID"><kbd aria-hidden="true">/</kbd></label>
+            <label class="filter-label"><span>Exibir</span><select id="filter"><option value="all">Todos os registros</option><option value="review">Precisam de revisão</option><option value="linked">Vínculo confirmado</option><option value="single">Apenas uma fonte</option><option value="no-drive">Sem pasta confirmada</option></select></label>
+          </div>
+          <div class="table-scroll" tabindex="0" aria-label="Tabela de clientes, role horizontalmente para mais colunas"><table><caption class="sr-only" id="caption">Clientes e correspondências entre fontes</caption><thead id="table-head"></thead><tbody id="table-body"></tbody></table></div>
+          <div id="empty" class="empty"><div class="empty-orb" aria-hidden="true"><svg><use href="#network"/></svg></div><h3>Conecte os pontos.</h3><p>Atualize as APIs para consultar os clientes no Triskelion, as pastas do Google Drive e os cadastros do Tiflux.</p><button id="empty-refresh" class="secondary">Consultar as três fontes</button></div>
+          <footer class="pagination"><span id="result-range" aria-live="polite">Nenhum registro carregado</span><div><label>Por página <select id="page-size"><option>25</option><option>50</option><option>100</option></select></label><button id="previous" class="page-button" aria-label="Página anterior" disabled>←</button><span id="page-number">1 / 1</span><button id="next" class="page-button" aria-label="Próxima página" disabled>→</button></div></footer>
+        </section>
+        <section id="drive-plan" class="drive-plan glass" aria-label="Plano de organização do Google Drive" hidden></section>
+        <div class="method"><svg aria-hidden="true"><use href="#info"/></svg><p id="method-text"><strong>Como ler os vínculos.</strong> CNPJ e IDs consistentes confirmam vínculos automáticos. Na aba Vinculações, aceitar reúne os registros e habilita o plano do Drive. Recusar ou revisar não desfaz movimentos já executados.</p></div>
+        <footer class="page-footer"><span><svg class="spark" aria-hidden="true"><use href="#sparkle"/></svg>Documenta Works</span><span>Cadastros disponíveis no escopo das credenciais · situação contratual não consultada</span></footer>
+      </main>
+    </div>
+  </div>
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <linearGradient id="g-iris" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8f3ff"/><stop offset=".5" stop-color="#d6c4ff"/><stop offset="1" stop-color="#ffc2ec"/></linearGradient>
+    <symbol id="sparkle" viewBox="0 0 24 24"><path fill="url(#g-iris)" stroke="none" d="M12 1.5c.7 5.6 4.9 9.8 10.5 10.5-5.6.7-9.8 4.9-10.5 10.5C11.3 16.9 7.1 12.7 1.5 12 7.1 11.3 11.3 7.1 12 1.5Z"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="network" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/></symbol>
+    <symbol id="folder" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></symbol>
+    <symbol id="ticket" viewBox="0 0 24 24"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4V5ZM15 5v3m0 3v2m0 3v3"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 4-8 9-8 9s-8-5-8-9V6l8-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="refresh-icon" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6 7a7 7 0 0 1 12-1l2 3M4 15l2 3a7 7 0 0 0 12-1"/></symbol>
+    <symbol id="search-icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7L10 14M10 3H3v18h18v-7"/></symbol>
+    <symbol id="history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 4v4h4"/><path d="M12 8v4l3 2"/></symbol>
+  </defs></svg>
+</body>
+</html>

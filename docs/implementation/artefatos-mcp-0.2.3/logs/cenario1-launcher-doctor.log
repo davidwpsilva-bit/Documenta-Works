@@ -1,0 +1,29 @@
+{
+  "ok": false,
+  "checks": [
+    {
+      "name": "ambiente",
+      "ok": false,
+      "details": {
+        "platform": "wsl",
+        "architecture": "x86_64",
+        "python_version": "3.12.3",
+        "assistant": "kiro",
+        "assistant_version": "2.2.1",
+        "kiro_version": "2.2.1",
+        "engine": null,
+        "blockers": [
+          "Kiro incompatível: somente perfil CLI 2.20.1/engine v2 validado; não será usado agente padrão."
+        ],
+        "platformHomologated": false
+      }
+    }
+  ],
+  "blockers": [
+    "Kiro incompatível: somente perfil CLI 2.20.1/engine v2 validado; não será usado agente padrão.",
+    "Configuração ausente ou inválida. Execute documenta-works setup.",
+    "Perfil ainda não configurado. Execute setup.",
+    "Cofre seguro indisponível; configure SecretService (Linux/WSL) ou WinVault (Windows)."
+  ],
+  "online": false
+}

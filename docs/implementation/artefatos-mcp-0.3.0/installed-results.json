@@ -1,0 +1,17 @@
+{
+  "version": "0.3.0",
+  "platform": "Linux/WSL2",
+  "realPipInstall": true,
+  "firstExit": 130,
+  "sameVersionExit": 0,
+  "globalCodexMcpAndAgent": true,
+  "personalServerPreserved": true,
+  "persistentShortcut": true,
+  "installedMcpThreeTools": true,
+  "noGoogleFailClosed": true,
+  "openUsesInstalledRuntime": true,
+  "sameVersionRuntimePreserved": true,
+  "twoUnrelatedProjectDirectories": true,
+  "googleOAuth": false,
+  "nativeWindows": false
+}

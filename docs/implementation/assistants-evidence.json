@@ -1,0 +1,20 @@
+{
+  "codexVersion": "0.167.0",
+  "configParsedByRealCli": true,
+  "method": "ephemeral -c overrides + mcp get; no global config changes or project trust approval",
+  "codexModelSession": false,
+  "claudeRealCli": false,
+  "desktopRealIntegration": false,
+  "mcp": {
+    "ok": true,
+    "message": "MCP stdio: três ferramentas de leitura descobertas, sem chamar modelo."
+  },
+  "version": "0.2.1",
+  "pytest": {
+    "passed": 226,
+    "failed": 0,
+    "seconds": 15.61
+  },
+  "installedCliIntegrate": true,
+  "bundleSha256": "ae7b9cf1946479273ae7e96642678e3c5454a2d2cbb7a2c0b6da14dab5fde652"
+}

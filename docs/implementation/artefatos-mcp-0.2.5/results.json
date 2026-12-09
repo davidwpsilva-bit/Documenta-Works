@@ -1,0 +1,16 @@
+{
+  "demo": {
+    "exit": 0,
+    "ansiPanel": true,
+    "cursorRestored": true
+  },
+  "update": {
+    "exit": 0,
+    "ansiPanel": true,
+    "cursorRestored": true
+  },
+  "configAndInventoryPreserved": true,
+  "googleOAuth": false,
+  "modelSession": false,
+  "platform": "WSL2 PTY 90x30; no native Windows test"
+}

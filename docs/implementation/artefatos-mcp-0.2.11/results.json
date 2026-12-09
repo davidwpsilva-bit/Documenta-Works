@@ -1,0 +1,15 @@
+{
+  "uiVersion": "0.2.11",
+  "browser": "Chromium headless on WSL2",
+  "desktop": "1440x1000",
+  "mobile": "390x844",
+  "horizontalOverflow": false,
+  "pageErrors": [],
+  "syntheticConfigUpload": true,
+  "requestLoggedWithoutConfigValues": true,
+  "googleLinkReusesBrowserContext": true,
+  "syntheticLoadingState": true,
+  "googleOAuth": false,
+  "nativeWindows": false,
+  "closeExit": 130
+}

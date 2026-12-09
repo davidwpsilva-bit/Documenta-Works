@@ -1,0 +1,54 @@
+[
+  {
+    "case": "temporary_home_original_path",
+    "platform": "wsl",
+    "version": "0.167.0",
+    "diagnostics": {
+      "native": {
+        "status": "available",
+        "exitCode": 0
+      },
+      "desktop": "not_checked",
+      "wsl": {
+        "status": "not_checked",
+        "installations": []
+      }
+    },
+    "blockers": []
+  },
+  {
+    "case": "temporary_home_minimal_path",
+    "platform": "wsl",
+    "version": null,
+    "diagnostics": {
+      "native": {
+        "status": "not_found"
+      },
+      "desktop": "not_checked",
+      "wsl": {
+        "status": "not_checked",
+        "installations": []
+      }
+    },
+    "blockers": [
+      "Codex não validado neste Linux/WSL. Confira a instalação no mesmo ambiente do MCP."
+    ]
+  },
+  {
+    "case": "temporary_home_explicit_user_bin",
+    "platform": "wsl",
+    "version": "0.167.0",
+    "diagnostics": {
+      "native": {
+        "status": "available",
+        "exitCode": 0
+      },
+      "desktop": "not_checked",
+      "wsl": {
+        "status": "not_checked",
+        "installations": []
+      }
+    },
+    "blockers": []
+  }
+]

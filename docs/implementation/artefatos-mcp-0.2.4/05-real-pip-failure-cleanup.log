@@ -1,0 +1,26 @@
+Documenta Works — instalação por usuário, sem administrador. Somente metadados do Drive; nenhuma movimentação. Use apenas bundle cuja origem foi aprovada pela TI.
+Runtime: /tmp/dw validação 024 s9andznj/Usuário falha/.local/share/documenta-works/runtimes/0.2.4
+Configuração: /tmp/dw validação 024 s9andznj/Usuário falha/.config/documenta-works
+Lançador: /tmp/dw validação 024 s9andznj/Usuário falha/.local/bin/documenta-works
+A instalação criará uma virtualenv e instalará dependências fixadas via PyPI HTTPS. Nenhuma dependência do sistema/Kiro será instalada silenciosamente.
+Autoriza preparar esses componentes? [s/N]: Instalação 0.2.3 detectada. Atualização para 0.2.4; conta e inventário serão preservados.
+Processing /home/davidwp/smart-folder-local-only/dist/documenta-works-installer-0.2.4/wheels/documenta_works-0.2.4-py3-none-any.whl
+INFO: pip is looking at multiple versions of documenta-works to determine which version is compatible with other requirements. This could take a while.
+
+The conflict is caused by:
+    documenta-works 0.2.4 depends on mcp==1.30.0
+    The user requested (constraint) mcp==1.30.0
+
+To fix this you could try to:
+1. loosen the range of package versions you've specified
+2. remove package versions to allow pip attempt to solve the dependency conflict
+
+Instalação não concluída. Confira Python 3.12, bundle aprovado, rede e permissões. Nenhuma configuração pessoal foi substituída.
+
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProxyError('Cannot connect to proxy.', NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7d33a1148260>: Failed to establish a new connection: [Errno 111] Connection refused'))': /simple/mcp/
+WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProxyError('Cannot connect to proxy.', NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7d33a1148f50>: Failed to establish a new connection: [Errno 111] Connection refused'))': /simple/mcp/
+WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProxyError('Cannot connect to proxy.', NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7d33a11490a0>: Failed to establish a new connection: [Errno 111] Connection refused'))': /simple/mcp/
+WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProxyError('Cannot connect to proxy.', NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7d33a11491f0>: Failed to establish a new connection: [Errno 111] Connection refused'))': /simple/mcp/
+WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProxyError('Cannot connect to proxy.', NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x7d33a11493a0>: Failed to establish a new connection: [Errno 111] Connection refused'))': /simple/mcp/
+ERROR: Cannot install documenta-works==0.2.4 because these package versions have conflicting dependencies.
+ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts

@@ -1,0 +1,6 @@
+TOOLS: ['find_documents', 'inventory_status', 'list_clients']
+readonly flags: [True, True, True]
+openworld flags: [True, True, True]
+CALL find_documents: blocked(access_unverified)=True traceback=False
+CALL list_clients: blocked(access_unverified)=True traceback=False
+CALL inventory_status: blocked(access_unverified)=True traceback=False

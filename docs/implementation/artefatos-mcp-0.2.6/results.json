@@ -1,0 +1,12 @@
+{
+  "installedVersion": "0.2.6",
+  "updateExit": 0,
+  "mcpTools": 3,
+  "recordsWritten": 4,
+  "mcpRecords": 3,
+  "selfReportedRecords": 1,
+  "queryArgumentsNotLogged": true,
+  "googleOAuth": false,
+  "modelSession": false,
+  "platform": "WSL2; no native Windows"
+}

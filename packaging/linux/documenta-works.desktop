@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Documenta Works
+Exec=/opt/documenta-works/documenta-works
+Icon=documenta-works
+Terminal=false
+Categories=Office;

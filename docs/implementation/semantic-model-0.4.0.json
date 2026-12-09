@@ -1,0 +1,11 @@
+{
+  "modelDimensions": 384,
+  "modelFingerprint": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2@faf4aa4225822f3bc6376869cb1164e8e3feedd0:mean:fastembed0.7.4:chunker112tokens16overlap",
+  "indexStatus": "complete",
+  "retrievalBasis": "local_semantic_embeddings",
+  "topSyntheticSource": "backup-procedure",
+  "semanticScore": 0.493134,
+  "encryptedIndex": true,
+  "googleReal": false,
+  "privateCorpusRead": false
+}

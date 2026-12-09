@@ -1,0 +1,19 @@
+{
+  "version": "0.2.4",
+  "zip": "/home/davidwp/smart-folder-local-only/dist/documenta-works-installer-0.2.4.zip",
+  "sha256": "20283549ec50e04037363585c89b08d7e185f0d3f8d14260e125a9258f6725ea",
+  "internalFilesVerified": 9,
+  "lintVersion": "0.15.0",
+  "rules": [
+    "E4",
+    "E7",
+    "E9",
+    "F"
+  ],
+  "oauthReal": false,
+  "providerSession": false,
+  "windowsNative": false,
+  "pytestPassed": 272,
+  "pytestSeconds": 14.21,
+  "lintPassed": true
+}

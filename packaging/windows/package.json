@@ -1,0 +1,7 @@
+{
+  "name": "documenta-works-desktop",
+  "version": "0.7.5",
+  "productName": "Documenta Works",
+  "main": "main.cjs",
+  "private": true
+}

@@ -1,0 +1,29 @@
+{
+  "prepared": {
+    "kiro": {
+      "workspace": "/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace",
+      "mcpConfig": "/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace/.kiro/agents/documenta-works.json",
+      "status": "prepared"
+    },
+    "codex": {
+      "assistant": "codex",
+      "workspace": "/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-codex",
+      "mcpConfig": "/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-codex/.codex/config.toml",
+      "guide": "/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-codex/GUIA-INSTALACAO.md",
+      "status": "prepared",
+      "hostSessionVerified": false
+    },
+    "claude-code": {
+      "assistant": "claude-code",
+      "workspace": "/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-claude-code",
+      "mcpConfig": "/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-claude-code/.mcp.json",
+      "guide": "/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-claude-code/GUIA-INSTALACAO.md",
+      "status": "prepared",
+      "hostSessionVerified": false
+    }
+  },
+  "missing": [],
+  "errors": {},
+  "hostSessionVerified": false
+}
+MCP configurado nos workspaces listados. Abra sua IA nessa pasta e aprove a conexão no aplicativo. Login Google e inventário exigem setup; nenhum aplicativo de IA foi baixado.

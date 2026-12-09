@@ -1,0 +1,13 @@
+{
+  "version": "0.2.8",
+  "packagePreparationExit": 0,
+  "installExit": 130,
+  "cancelledBeforeGoogleLogin": true,
+  "corporateConfigCopied": true,
+  "configValuesNotPrinted": true,
+  "personalOAuthUsed": false,
+  "googleApiCalled": false,
+  "nativeWindows": false,
+  "platform": "WSL2; new isolated HOME",
+  "configType": "synthetic; not usable for Google login"
+}

@@ -1,0 +1,19 @@
+{
+  "desktop": {
+    "width": 1440,
+    "document": 1440
+  },
+  "mobile": {
+    "width": 390,
+    "document": 390,
+    "composerBottom": 768,
+    "height": 844
+  },
+  "errors": [],
+  "externalRequests": 0,
+  "verifiedSource": true,
+  "suggestionsDoNotSend": true,
+  "xssBlocked": true,
+  "cancellation": true,
+  "syntheticOnly": true
+}

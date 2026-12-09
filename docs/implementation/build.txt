@@ -1,0 +1,11 @@
+Processing /tmp/documenta-wheel-bk5kvudi/project
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: documenta-works
+  Building wheel for documenta-works (pyproject.toml): started
+  Building wheel for documenta-works (pyproject.toml): finished with status 'done'
+  Created wheel for documenta-works: filename=documenta_works-0.2.0-py3-none-any.whl size=33614 sha256=9d16bf3f1f6e480ddd7c1e2b22db98d0e902088b13677a96a5dcdf5f1f97d656
+  Stored in directory: /tmp/pip-ephem-wheel-cache-x9p_dqm4/wheels/4b/95/e4/c90a5f3b29c3f55d64b6d13cc0e60671ec7d1912f7203f951e
+Successfully built documenta-works
+dist/agent/documenta-works-0.2.0.zip
+/home/davidwp/smart-folder-local-only/dist/agent/documenta_works-0.2.0-py3-none-any.whl

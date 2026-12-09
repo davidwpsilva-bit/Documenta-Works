@@ -1,0 +1,33 @@
+Documenta Works — instalação por usuário, sem administrador. Somente metadados do Drive; nenhuma movimentação. Use apenas bundle cuja origem foi aprovada pela TI.
+Runtime: /tmp/dw validação 024 s9andznj/Usuário com espaços/.local/share/documenta-works/runtimes/0.2.4
+Configuração: /tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-works
+Lançador: /tmp/dw validação 024 s9andznj/Usuário com espaços/.local/bin/documenta-works
+A instalação criará uma virtualenv e instalará dependências fixadas via PyPI HTTPS. Nenhuma dependência do sistema/Kiro será instalada silenciosamente.
+Autoriza preparar esses componentes? [s/N]: Instalação 0.2.4 detectada. Atualização para 0.2.4; conta e inventário serão preservados.
+Esta versão já está instalada. Apenas as integrações serão verificadas; sem pip ou novo login.
+{
+  "prepared": {
+    "kiro": {
+      "workspace": "/tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-works/workspace",
+      "mcpConfig": "/tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-works/workspace/.kiro/agents/documenta-works.json",
+      "status": "prepared"
+    },
+    "codex": {
+      "assistant": "codex",
+      "workspace": "/tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-works/workspace-codex",
+      "mcpConfig": "/tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-works/workspace-codex/.codex/config.toml",
+      "guide": "/tmp/dw validação 024 s9andznj/Usuário com espaços/.config/documenta-works/workspace-codex/GUIA-INSTALACAO.md",
+      "status": "prepared",
+      "hostSessionVerified": false
+    }
+  },
+  "missing": [
+    "claude-code"
+  ],
+  "errors": {},
+  "hostSessionVerified": false
+}
+MCP configurado nos workspaces listados. Abra sua IA nessa pasta e aprove a conexão no aplicativo.
+Login Google e inventário exigem setup; nenhum aplicativo de IA foi baixado.
+Componentes prontos; integrações preparadas. Aprove a conexão no aplicativo.
+

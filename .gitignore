@@ -1,0 +1,42 @@
+# Build outputs, installers, and release artifacts
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+.venv-agent/
+venv/
+env/
+
+# Python caches and test/lint artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node dependencies
+node_modules/
+
+# Internal operational reports and local exports
+reports/
+src/smart_folder/panel_data/
+
+# Secrets, local credentials, and environment files
+.env
+.env.*
+*.pem
+*.key
+*client_secret*.json
+*credentials*.json
+*token*.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*:Zone.Identifier

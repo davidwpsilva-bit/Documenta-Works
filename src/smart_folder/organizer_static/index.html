@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0f14"><meta name="color-scheme" content="dark"><title>Organizar e aprovar · Smart Folder</title><link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Ir para o organizador</a>
+<header class="topbar"><a class="brand" href="/">smart folder<span>Google Drive</span></a><span class="local">Execução local · aprovação manual</span></header>
+<main id="main">
+  <div class="heading"><div><h1>Encontre os arquivos soltos.</h1><p>Vasculhe a documentação, confira as sugestões e aprove somente o que fizer sentido.</p></div><span class="connection" id="connection">Aguardando conexão</span></div>
+  <ol class="steps" aria-label="Etapas da organização"><li id="step-select" class="active"><span>1</span>Vasculhar arquivos</li><li id="step-review"><span>2</span>Revisar o plano</li><li id="step-execute"><span>3</span>Aprovar e executar</li></ol>
+  <div id="message" role="status" aria-live="polite" hidden></div>
+  <div class="workspace">
+    <section class="setup" aria-labelledby="setup-title"><h2 id="setup-title">Varredura do Drive</h2><p>Procura arquivos soltos na raiz de documentação configurada e em suas subpastas.</p><button id="scan" class="primary">Vasculhar arquivos soltos</button><button id="cancel-scan" class="secondary" hidden>Cancelar varredura</button><div id="scan-progress" role="status" aria-live="polite"><p class="muted">Pronto para analisar somente os metadados.</p></div><div class="rules"><h3>Como surgem as sugestões</h3><code>Pasta / Tipo / Ano / Mês</code><p>Usa o nome, o tipo, a data de criação UTC e o contexto da pasta. Não lê o conteúdo dos arquivos nem consulta cadastros.</p><p>Arquivos na raiz podem ser associados a pastas pelo nome. A associação é uma sugestão para sua revisão.</p><p>Estruturas já no padrão tipo/ano/mês e atalhos são preservados. Sem exclusão ou sobrescrita.</p><small>Limites: 1.000 pastas, 20.000 arquivos, profundidade de 20 níveis e 5 minutos. Varreduras parciais permitem aprovar os arquivos encontrados após revalidação individual.</small></div></section>
+    <section class="review" aria-labelledby="review-title"><div class="section-heading"><h2 id="review-title">Sugestões de organização</h2><span id="plan-status" class="tag">Nenhum plano</span></div><div id="empty"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 13V9h13l5 6h18v24H6V13Zm9 14h18m-9-7v14"/></svg><h3>O Drive mostra onde começar.</h3><p>Inicie a varredura para encontrar arquivos soltos e comparar o local atual com o destino sugerido.</p><span>A análise não altera seu Google Drive.</span></div><div id="plan" hidden></div></section>
+  </div>
+  <section class="history"><div class="section-heading"><h2>Histórico de execuções</h2><span class="tag" id="history-count">0 execuções</span></div><p class="history-note">Resultados ficam salvos neste computador. Interrupções podem deixar alterações parciais; confira o resultado antes de tentar novamente.</p><div id="history-list"><p class="muted">Nenhuma execução registrada nesta versão.</p></div></section>
+  <footer><span>Smart Folder · Organizador do Drive</span><span>Vasculhar → sugerir → selecionar → aprovar → executar</span></footer>
+</main>
+</body></html>

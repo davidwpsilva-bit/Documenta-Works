@@ -1,0 +1,1515 @@
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/assistants.py:3:1
+   |
+ 1 |   """Host-independent MCP exports and installation guides, without changing personal config."""
+ 2 |
+ 3 | / import hashlib
+ 4 | | import json
+ 5 | | import os
+ 6 | | from pathlib import Path
+ 7 | | import shutil
+ 8 | | import sys
+ 9 | | import tempfile
+10 | | from .paths import atomic_json
+11 | | from .profiles import PROMPT
+   | |____________________________^
+12 |
+13 |   ASSISTANTS = {
+   |
+help: Organize imports
+   |
+5  | import os
+   - from pathlib import Path
+6  | import shutil
+7  | import sys
+8  | import tempfile
+9  + from pathlib import Path
+10 +
+11 | from .paths import atomic_json
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/assistants.py:29:5
+   |
+27 |   def auto_integrate(paths, python=None, which=shutil.which, runner=None):
+28 |       """Prepare owned workspaces for every detected CLI; never install/login to hosts."""
+29 | /     from .preflight import inspect_environment
+30 | |     from .profiles import render_profile, install_profile
+31 | |     import subprocess
+   | |_____________________^
+32 |
+33 |       python = Path(python or sys.executable)
+   |
+help: Organize imports
+   |
+28 |     """Prepare owned workspaces for every detected CLI; never install/login to hosts."""
+   -     from .preflight import inspect_environment
+   -     from .profiles import render_profile, install_profile
+29 |     import subprocess
+30 |
+31 +     from .preflight import inspect_environment
+32 +     from .profiles import install_profile, render_profile
+33 +
+34 |     python = Path(python or sys.executable)
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/documenta_works/bootstrap.py:3:1
+  |
+1 |   """Stable entry point: authenticated version dispatch and conservative cleanup."""
+2 |
+3 | / import hashlib
+4 | | import json
+5 | | from pathlib import Path
+6 | | import subprocess
+7 | | import sys
+8 | | from .paths import resolve_paths, atomic_json
+  | |_____________________________________________^
+help: Organize imports
+   |
+4  | import json
+   - from pathlib import Path
+5  | import subprocess
+6  | import sys
+   - from .paths import resolve_paths, atomic_json
+7  + from pathlib import Path
+8  +
+9  + from .paths import atomic_json, resolve_paths
+10 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/bootstrap.py:23:5
+   |
+22 |   def _install_update(package, manifest_file, signature_file, trusted_key_file, paths):
+23 | /     from .release import activate_release, verify_release, ReleaseError, _version
+24 | |     from . import __version__
+   | |_____________________________^
+25 |
+26 |       manifest = json.loads(Path(manifest_file).read_text(encoding="utf-8"))
+   |
+help: Organize imports
+   |
+22 | def _install_update(package, manifest_file, signature_file, trusted_key_file, paths):
+   -     from .release import activate_release, verify_release, ReleaseError, _version
+23 |     from . import __version__
+24 +     from .release import ReleaseError, _version, activate_release, verify_release
+25 |
+   |
+
+PLW1510 `subprocess.run` without explicit `check` argument
+  --> src/documenta_works/bootstrap.py:48:18
+   |
+46 | …     # Trusted code only. No OAuth, model, personal config or online diagnostics.
+47 | …     code = "import sys; sys.path.insert(0,sys.argv[1]); from documenta_works.catalog import normalize; from documenta_works.cli impo…
+48 | …     result = subprocess.run(
+   |                ^^^^^^^^^^^^^^
+49 | …         [sys.executable, "-I", "-B", "-c", code, str(staged)], capture_output=True, timeout=20
+50 | …     )
+   |
+help: Add explicit `check=False`
+   |
+48 |         result = subprocess.run(
+   -             [sys.executable, "-I", "-B", "-c", code, str(staged)], capture_output=True, timeout=20
+49 +             [sys.executable, "-I", "-B", "-c", code, str(staged)], check=False, capture_output=True, timeout=20
+50 |         )
+   |
+note: This suggestion may be incorrect or produce invalid syntax. It requires manual review and cannot be applied automatically
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/bootstrap.py:59:5
+   |
+58 |   def active_release(paths):
+59 | /     from .release import (
+60 | |         verify_manifest,
+61 | |         _verify_tree,
+62 | |         _no_symlinks,
+63 | |         _version,
+64 | |         canonical_manifest,
+65 | |         ReleaseError,
+66 | |     )
+   | |_____^
+67 |
+68 |       pointer = paths.releases / "current.json"
+   |
+help: Organize imports
+   |
+59 |     from .release import (
+   -         verify_manifest,
+60 +         ReleaseError,
+61 +         _no_symlinks,
+62 |         _verify_tree,
+   -         _no_symlinks,
+63 |         _version,
+64 |         canonical_manifest,
+   -         ReleaseError,
+65 +         verify_manifest,
+66 |     )
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/bootstrap.py:91:5
+   |
+90 |   def uninstall_owned(paths):
+91 | /     from .profiles import _digest
+92 | |     from .assistants import remove_integration_exports
+   | |______________________________________________________^
+93 |
+94 |       exports = remove_integration_exports(paths)
+   |
+help: Organize imports
+   |
+90 | def uninstall_owned(paths):
+91 +     from .assistants import remove_integration_exports
+92 |     from .profiles import _digest
+   -     from .assistants import remove_integration_exports
+93 |
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> src/documenta_works/bootstrap.py:111:16
+    |
+109 |             marker.unlink()
+110 |             removed.append("perfil local próprio")
+111 |         except Exception:
+    |                ^^^^^^^^^
+112 |             preserved.append("perfil alterado ou não pertencente à instalação")
+113 |     install = paths.config / "install.json"
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> src/documenta_works/bootstrap.py:126:16
+    |
+124 |                 launcher.unlink()
+125 |                 removed.append("lançador próprio")
+126 |         except Exception:
+    |                ^^^^^^^^^
+127 |             preserved.append("lançador não verificado")
+128 |     return {
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> src/documenta_works/bootstrap.py:155:12
+    |
+153 |     except SystemExit:
+154 |         raise
+155 |     except Exception:
+    |            ^^^^^^^^^
+156 |         print(
+157 |             "Release ativa inválida; inicialização bloqueada. Solicite reparo à TI.",
+    |
+
+FURB162 Unnecessary timezone replacement with zero offset
+  --> src/documenta_works/catalog.py:71:43
+   |
+69 |     def status(self):
+70 |         self.load()
+71 |         captured = datetime.fromisoformat(self.inventory["collectedAt"].replace("Z", "+00:00"))
+   |                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+72 |         if captured.tzinfo is None:
+73 |             captured = captured.replace(tzinfo=UTC)
+   |
+help: Remove `.replace()` call
+   |
+70 |         self.load()
+   -         captured = datetime.fromisoformat(self.inventory["collectedAt"].replace("Z", "+00:00"))
+71 +         captured = datetime.fromisoformat(self.inventory["collectedAt"])
+72 |         if captured.tzinfo is None:
+   |
+note: This is an unsafe fix and may change runtime behavior
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/documenta_works/cli.py:3:1
+  |
+1 |   """Product CLI; safe errors, no default agent and no implicit content access."""
+2 |
+3 | / import argparse
+4 | | import json
+5 | | import subprocess
+6 | | import sys
+7 | | from pathlib import Path
+8 | | from .paths import resolve_paths, context_key
+  | |_____________________________________________^
+help: Organize imports
+   |
+7  | from pathlib import Path
+   - from .paths import resolve_paths, context_key
+8  |
+9  + from .paths import context_key, resolve_paths
+10 +
+11 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/cli.py:12:5
+   |
+11 |   def open_chat(paths=None):
+12 | /     from .preflight import inspect_environment
+13 | |     from .profiles import validate_profile, render_profile
+14 | |     from .doctor import probe_mcp
+15 | |     from .config import load_service
+   | |____________________________________^
+16 |
+17 |       paths = paths or resolve_paths()
+   |
+help: Organize imports
+   |
+11 | def open_chat(paths=None):
+12 +     from .config import load_service
+13 +     from .doctor import probe_mcp
+14 |     from .preflight import inspect_environment
+   -     from .profiles import validate_profile, render_profile
+   -     from .doctor import probe_mcp
+   -     from .config import load_service
+15 +     from .profiles import render_profile, validate_profile
+16 |
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> src/documenta_works/cli.py:170:12
+    |
+168 |         print("Cancelado.")
+169 |         return 130
+170 |     except Exception:
+    |            ^^^^^^^^^
+171 |         print(
+172 |             "Operação não concluída; chat não iniciado. Execute documenta-works doctor ou setup. Configuração, cofre, rede e permissõ…
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/documenta_works/config.py:3:1
+  |
+1 |   """Non-secret user context. Credential material is exclusively in OS vault."""
+2 |
+3 | / import json
+4 | | from pathlib import Path
+5 | | from .paths import resolve_paths, context_key
+  | |_____________________________________________^
+help: Organize imports
+  |
+4 | from pathlib import Path
+  - from .paths import resolve_paths, context_key
+5 |
+6 + from .paths import context_key, resolve_paths
+7 +
+8 |
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/config.py:20:5
+   |
+19 |   def load_service(path=None):
+20 | /     from .vault import SecureVault
+21 | |     from .oauth import load_credentials
+22 | |     from .drive import DriveClient
+23 | |     from .search import AuthorizedSearch
+   | |________________________________________^
+24 |
+25 |       config = read_config(path)
+   |
+help: Organize imports
+   |
+19 | def load_service(path=None):
+   -     from .vault import SecureVault
+20 +     from .drive import DriveClient
+21 |     from .oauth import load_credentials
+   -     from .drive import DriveClient
+22 |     from .search import AuthorizedSearch
+23 +     from .vault import SecureVault
+24 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/documenta_works/doctor.py:3:1
+  |
+1 |   """Read-only local diagnostics; --online adds explicitly requested Drive reads."""
+2 |
+3 | / import asyncio
+4 | | import sys
+5 | | import anyio
+6 | | from .paths import resolve_paths
+7 | | from .preflight import inspect_environment
+8 | | from .config import read_config, load_service
+  | |_____________________________________________^
+help: Organize imports
+   |
+4  | import sys
+5  +
+6  | import anyio
+7  +
+8  + from .config import load_service, read_config
+9  | from .paths import resolve_paths
+10 | from .preflight import inspect_environment
+   - from .config import read_config, load_service
+11 |
+   |
+
+SIM117 [*] Use a single `with` statement with multiple contexts instead of nested `with` statements
+  --> src/documenta_works/doctor.py:28:13
+   |
+26 |                   ],
+27 |               )
+28 | /             async with stdio_client(params) as (r, w):
+29 | |                 async with ClientSession(r, w) as session:
+   | |__________________________________________________________^
+30 |                       await session.initialize()
+31 |                       tools = (await session.list_tools()).tools
+   |
+help: Combine `with` statements
+   |
+27 |             )
+   -             async with stdio_client(params) as (r, w):
+   -                 async with ClientSession(r, w) as session:
+   -                     await session.initialize()
+   -                     tools = (await session.list_tools()).tools
+   -                     if {t.name for t in tools} != {
+   -                         "find_documents",
+   -                         "list_clients",
+   -                         "inventory_status",
+   -                     }:
+   -                         raise ValueError("Unexpected tools")
+28 +             async with stdio_client(params) as (r, w), ClientSession(r, w) as session:
+29 +                 await session.initialize()
+30 +                 tools = (await session.list_tools()).tools
+31 +                 if {t.name for t in tools} != {
+32 +                     "find_documents",
+33 +                     "list_clients",
+34 +                     "inventory_status",
+35 +                 }:
+36 +                     raise ValueError("Unexpected tools")
+37 |
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+  --> src/documenta_works/doctor.py:45:12
+   |
+43 |             "message": "MCP stdio: três ferramentas de leitura descobertas, sem chamar modelo.",
+44 |         }
+45 |     except Exception:
+   |            ^^^^^^^^^
+46 |         return {
+47 |             "ok": False,
+   |
+
+S110 `try`-`except`-`pass` detected, consider logging the exception
+  --> src/documenta_works/doctor.py:57:5
+   |
+55 |       try:
+56 |           context = read_config(paths.config / "config.json")
+57 | /     except Exception:
+58 | |         pass
+   | |____________^
+59 |       assistant = context.get("assistant", "kiro")
+60 |       environment = inspect_environment(assistant=assistant)
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+  --> src/documenta_works/doctor.py:57:12
+   |
+55 |     try:
+56 |         context = read_config(paths.config / "config.json")
+57 |     except Exception:
+   |            ^^^^^^^^^
+58 |         pass
+59 |     assistant = context.get("assistant", "kiro")
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+  --> src/documenta_works/doctor.py:66:12
+   |
+64 |         read_config(paths.config / "config.json")
+65 |         checks.append({"name": "contexto", "ok": True})
+66 |     except Exception:
+   |            ^^^^^^^^^
+67 |         blockers.append("Configuração ausente ou inválida. Execute documenta-works setup.")
+68 |     if assistant == "kiro":
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+  --> src/documenta_works/doctor.py:97:12
+   |
+95 |             }
+96 |         )
+97 |     except Exception:
+   |            ^^^^^^^^^
+98 |         blockers.append(
+99 |             "Cofre seguro indisponível; configure SecretService (Linux/WSL) ou WinVault (Windows)."
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/drive.py:3:1
+   |
+ 1 |   """Metadata-only Drive v3 adapter. No arbitrary URLs, downloads or mutations."""
+ 2 |
+ 3 | / import json
+ 4 | | import re
+ 5 | | import time
+ 6 | | from urllib.parse import urlencode, urlparse, parse_qs
+ 7 | | from urllib.request import Request, urlopen
+ 8 | | from urllib.error import HTTPError, URLError
+   | |____________________________________________^
+ 9 |
+10 |   FOLDER = "application/vnd.google-apps.folder"
+   |
+help: Organize imports
+  |
+5 | import time
+  - from urllib.parse import urlencode, urlparse, parse_qs
+6 + from urllib.error import HTTPError, URLError
+7 + from urllib.parse import parse_qs, urlencode, urlparse
+8 | from urllib.request import Request, urlopen
+  - from urllib.error import HTTPError, URLError
+9 |
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/drive.py:48:17
+   |
+46 |               headers = {}
+47 |               try:
+48 | /                 from google.auth.transport.requests import Request as GoogleRequest
+49 | |                 from .oauth import _private_provider_logs
+   | |_________________________________________________________^
+50 |
+51 |                   with _private_provider_logs():
+   |
+help: Organize imports
+   |
+48 |                 from google.auth.transport.requests import Request as GoogleRequest
+49 +
+50 |                 from .oauth import _private_provider_logs
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+  --> src/documenta_works/drive.py:82:20
+   |
+80 |             except (OSError, URLError, ValueError):
+81 |                 raise DriveError("network_unavailable") from None
+82 |             except Exception:
+   |                    ^^^^^^^^^
+83 |                 raise DriveError("authentication_required") from None
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/documenta_works/mcp_server.py:3:1
+  |
+1 |   """Exactly three public metadata tools; no write, shell, or arbitrary HTTP."""
+2 |
+3 | / import argparse
+4 | | from mcp.server.fastmcp import FastMCP
+5 | | from mcp.types import ToolAnnotations
+6 | | from .config import load_service
+  | |________________________________^
+help: Organize imports
+  |
+3 | import argparse
+4 +
+5 | from mcp.server.fastmcp import FastMCP
+6 | from mcp.types import ToolAnnotations
+7 +
+8 | from .config import load_service
+  |
+
+BLE001 Do not catch blind exception: `Exception`
+  --> src/documenta_works/mcp_server.py:18:16
+   |
+16 |         try:
+17 |             return getattr(service_factory(), method)(*args)
+18 |         except Exception:
+   |                ^^^^^^^^^
+19 |             return {
+20 |                 "status": "access_unverified",
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/paths.py:3:1
+   |
+ 1 |   """Per-user paths; no pilot credentials or datasets."""
+ 2 |
+ 3 | / from dataclasses import dataclass
+ 4 | | from pathlib import Path
+ 5 | | import hashlib
+ 6 | | import sys
+ 7 | | import json
+ 8 | | import os
+ 9 | | import tempfile
+10 | | from contextlib import contextmanager
+   | |_____________________________________^
+help: Organize imports
+   |
+2  |
+   - from dataclasses import dataclass
+   - from pathlib import Path
+3  | import hashlib
+   - import sys
+4  | import json
+5  | import os
+6  + import sys
+7  | import tempfile
+8  | from contextlib import contextmanager
+9  + from dataclasses import dataclass
+10 + from pathlib import Path
+11 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/profiles.py:3:1
+   |
+ 1 |   """Owned local workspace profile. Never overwrites a personal global profile."""
+ 2 |
+ 3 | / from pathlib import Path
+ 4 | | import hashlib
+ 5 | | import json
+ 6 | | import re
+ 7 | | import subprocess
+ 8 | | from .paths import atomic_json
+   | |______________________________^
+ 9 |
+10 |   TOOLS = [
+   |
+help: Organize imports
+  |
+2 |
+  - from pathlib import Path
+3 | import hashlib
+4 | import json
+5 | import re
+6 | import subprocess
+7 + from pathlib import Path
+8 +
+9 | from .paths import atomic_json
+  |
+
+FURB167 [*] Use of regular expression alias `re.M`
+  --> src/documenta_works/profiles.py:79:81
+   |
+77 |         if args[-1] == "list":
+78 |             clean = re.sub(r"\x1b\[[0-9;]*m", "", result.stdout + result.stderr)
+79 |             if not re.search(r"^\s*\*?\s*documenta-works\s+Workspace\b", clean, re.M):
+   |                                                                                 ^^^^
+80 |                 raise ProfileError("Agente não descoberto; fallback bloqueado.")
+81 |     return True
+   |
+help: Replace with `re.MULTILINE`
+   |
+78 |             clean = re.sub(r"\x1b\[[0-9;]*m", "", result.stdout + result.stderr)
+   -             if not re.search(r"^\s*\*?\s*documenta-works\s+Workspace\b", clean, re.M):
+79 +             if not re.search(r"^\s*\*?\s*documenta-works\s+Workspace\b", clean, re.MULTILINE):
+80 |                 raise ProfileError("Agente não descoberto; fallback bloqueado.")
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/release.py:8:1
+   |
+ 6 |   """
+ 7 |
+ 8 | / from __future__ import annotations
+ 9 | |
+10 | | import hashlib
+11 | | import json
+12 | | import os
+13 | | from pathlib import Path, PurePosixPath
+14 | | import re
+15 | | import shutil
+16 | | import stat
+17 | | import tempfile
+18 | | import zipfile
+   | |______________^
+help: Organize imports
+   |
+12 | import os
+   - from pathlib import Path, PurePosixPath
+13 | import re
+--------------------------------------------------------------------------------
+17 | import zipfile
+18 + from pathlib import Path, PurePosixPath
+19 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/documenta_works/search.py:3:1
+  |
+1 |   """Fail-closed search: only freshly authorized metadata reaches MCP/model."""
+2 |
+3 | / import time
+4 | | from .catalog import DocumentIndex, normalize
+5 | | from .drive import FOLDER, SHORTCUT, DriveError
+  | |_______________________________________________^
+help: Organize imports
+  |
+3 | import time
+4 +
+5 | from .catalog import DocumentIndex, normalize
+  |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> src/documenta_works/search.py:126:16
+    |
+124 |             )
+125 |             return result
+126 |         except Exception:
+    |                ^^^^^^^^^
+127 |             return self._blocked()
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> src/documenta_works/search.py:146:16
+    |
+144 |             )
+145 |             return result
+146 |         except Exception:
+    |                ^^^^^^^^^
+147 |             return self._blocked()
+    |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> src/documenta_works/search.py:161:16
+    |
+159 |                 "fileResultsRequireIndividualCheck": True,
+160 |             }
+161 |         except Exception:
+    |                ^^^^^^^^^
+162 |             return self._blocked()
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/documenta_works/sync.py:3:1
+  |
+1 |   """Scoped metadata traversal with candidate snapshots and atomic promotion."""
+2 |
+3 | / from collections import deque
+4 | | from datetime import datetime, UTC
+5 | | import uuid
+6 | | import time
+7 | | from .drive import FOLDER, SHORTCUT, DriveError
+8 | | from .paths import atomic_json
+  | |______________________________^
+help: Organize imports
+  |
+2 |
+  - from collections import deque
+  - from datetime import datetime, UTC
+3 + import time
+4 | import uuid
+  - import time
+5 + from collections import deque
+6 + from datetime import UTC, datetime
+7 +
+8 | from .drive import FOLDER, SHORTCUT, DriveError
+  |
+
+BLE001 Do not catch blind exception: `Exception`
+  --> src/documenta_works/sync.py:34:12
+   |
+32 |         if root.get("mimeType") != FOLDER or root.get("trashed"):
+33 |             raise DriveError("invalid_root")
+34 |     except Exception:
+   |            ^^^^^^^^^
+35 |         return {
+36 |             "status": "failed",
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+   --> src/documenta_works/sync.py:136:5
+    |
+135 |   def sync_inventory(api, context, data_dir, progress=lambda value: None, **limits):
+136 | /     from pathlib import Path
+137 | |     from .paths import operation_lock
+    | |_____________________________________^
+138 |
+139 |       try:
+    |
+help: Organize imports
+    |
+136 |     from pathlib import Path
+137 +
+138 |     from .paths import operation_lock
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/documenta_works/uninstall.py:3:1
+  |
+1 |   """Conservative removal of authenticated release files, never personal integration/data."""
+2 |
+3 | / import hashlib
+4 | | from pathlib import Path
+5 | | from .release import verify_manifest, _safe_path, _no_symlinks, ReleaseError
+  | |____________________________________________________________________________^
+help: Organize imports
+  |
+4 | from pathlib import Path
+  - from .release import verify_manifest, _safe_path, _no_symlinks, ReleaseError
+5 |
+6 + from .release import ReleaseError, _no_symlinks, _safe_path, verify_manifest
+7 +
+8 |
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/documenta_works/wizard.py:3:1
+  |
+1 |   """Shared Portuguese terminal wizard. Injectable input/output; no implicit model call."""
+2 |
+3 | / import json
+4 | | import subprocess
+5 | | import sys
+6 | | from pathlib import Path
+7 | | from .paths import resolve_paths, context_key, atomic_json
+  | |__________________________________________________________^
+help: Organize imports
+   |
+6  | from pathlib import Path
+   - from .paths import resolve_paths, context_key, atomic_json
+7  |
+8  + from .paths import atomic_json, context_key, resolve_paths
+9  +
+10 |
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+  --> src/documenta_works/wizard.py:36:16
+   |
+34 | …     except SetupError as exc:
+35 | …         output_fn(str(exc))
+36 | …     except Exception:
+   |              ^^^^^^^^^
+37 | …         output_fn(
+38 | …             "Etapa não concluída. Verifique dependências, configuração, rede e permissões. Repita ou cancele; nenhum detalhe sensíve…
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/documenta_works/wizard.py:44:5
+   |
+43 |   def run_setup(input_fn=input, output_fn=print, paths=None, assistant=None):
+44 | /     from .preflight import inspect_environment
+45 | |     from .oauth import authenticate, load_credentials
+46 | |     from .vault import SecureVault
+47 | |     from .drive import DriveClient, parse_root, FOLDER
+48 | |     from .sync import sync_inventory
+49 | |     from .profiles import render_profile, install_profile, validate_profile
+50 | |     from .doctor import probe_mcp
+   | |_________________________________^
+51 |
+52 |       paths = paths or resolve_paths()
+   |
+help: Organize imports
+   |
+43 | def run_setup(input_fn=input, output_fn=print, paths=None, assistant=None):
+44 +     from .doctor import probe_mcp
+45 +     from .drive import FOLDER, DriveClient, parse_root
+46 +     from .oauth import authenticate, load_credentials
+47 |     from .preflight import inspect_environment
+   -     from .oauth import authenticate, load_credentials
+48 +     from .profiles import install_profile, render_profile, validate_profile
+49 +     from .sync import sync_inventory
+50 |     from .vault import SecureVault
+   -     from .drive import DriveClient, parse_root, FOLDER
+   -     from .sync import sync_inventory
+   -     from .profiles import render_profile, install_profile, validate_profile
+   -     from .doctor import probe_mcp
+51 |
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+  --> src/documenta_works/wizard.py:92:16
+   |
+90 |         try:
+91 |             state["vault"] = SecureVault()
+92 |         except Exception:
+   |                ^^^^^^^^^
+93 |             raise SetupError(
+94 |                 "Cofre seguro indisponível. Configure SecretService (Linux/WSL) ou WinVault (Windows); não há armazenamento plaintext."
+   |
+
+PLW1510 `subprocess.run` without explicit `check` argument
+   --> src/documenta_works/wizard.py:108:18
+    |
+106 |             )
+107 |             return
+108 |         status = subprocess.run(["kiro-cli", "whoami"], capture_output=True, text=True, timeout=20)
+    |                  ^^^^^^^^^^^^^^
+109 |         if status.returncode:
+110 |             output_fn("É necessário login oficial do Kiro. O aplicativo não coleta sua senha.")
+    |
+help: Add explicit `check=False`
+    |
+107 |             return
+    -         status = subprocess.run(["kiro-cli", "whoami"], capture_output=True, text=True, timeout=20)
+108 +         status = subprocess.run(["kiro-cli", "whoami"], check=False, capture_output=True, text=True, timeout=20)
+109 |         if status.returncode:
+    |
+note: This suggestion may be incorrect or produce invalid syntax. It requires manual review and cannot be applied automatically
+
+PLW1510 `subprocess.run` without explicit `check` argument
+   --> src/documenta_works/wizard.py:113:16
+    |
+111 |             if input_fn("Executar kiro-cli login? [s/N]: ").strip().lower() != "s":
+112 |                 raise SetupError("Login pendente; repita esta etapa depois.")
+113 |             if subprocess.run(["kiro-cli", "login"]).returncode:
+    |                ^^^^^^^^^^^^^^
+114 |                 raise SetupError("Login Kiro não concluído.")
+    |
+help: Add explicit `check=False`
+    |
+112 |                 raise SetupError("Login pendente; repita esta etapa depois.")
+    -             if subprocess.run(["kiro-cli", "login"]).returncode:
+113 +             if subprocess.run(["kiro-cli", "login"], check=False).returncode:
+114 |                 raise SetupError("Login Kiro não concluído.")
+    |
+note: This suggestion may be incorrect or produce invalid syntax. It requires manual review and cannot be applied automatically
+
+BLE001 Do not catch blind exception: `Exception`
+   --> src/documenta_works/wizard.py:133:16
+    |
+131 |             state["auth"] = auth
+132 |             state["api"] = DriveClient(load_credentials(state["vault"], auth["credential_ref"]))
+133 |         except Exception:
+    |                ^^^^^^^^^
+134 |             raise SetupError(
+135 |                 "Google não conectado. Confira aplicativo aprovado, conta, navegador, rede e cofre."
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/smart_folder/analytics_panel.py:1:1
+  |
+1 | / import json,re,unicodedata
+2 | | from pathlib import Path
+  | |________________________^
+3 |   DATA=Path(__file__).with_name("panel_data")
+4 |   def norm(v):return re.sub(r"[^a-z0-9]","",unicodedata.normalize("NFD",str(v).lower()).encode("ascii","ignore").decode())
+  |
+help: Organize imports
+  |
+  - import json,re,unicodedata
+1 + import json
+2 + import re
+3 + import unicodedata
+4 | from pathlib import Path
+5 +
+6 | DATA=Path(__file__).with_name("panel_data")
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/smart_folder/client_registry.py:2:1
+  |
+1 |   """Conservative identity reconciliation. Folder names are suggestions, never identity proof."""
+2 | / from __future__ import annotations
+3 | |
+4 | | import re
+5 | | import json
+6 | | from pathlib import Path
+7 | | import unicodedata
+8 | | from collections import defaultdict
+  | |___________________________________^
+help: Organize imports
+  |
+3 |
+4 + import json
+5 | import re
+  - import json
+  - from pathlib import Path
+6 | import unicodedata
+7 | from collections import defaultdict
+8 + from pathlib import Path
+9 |
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/smart_folder/dashboard.py:2:1
+   |
+ 1 |   """Local monolith for read-only customer registry integration."""
+ 2 | / from __future__ import annotations
+ 3 | | from .analytics_panel import build_analytics
+ 4 | |
+ 5 | | import argparse
+ 6 | | import copy
+ 7 | | import json
+ 8 | | import mimetypes
+ 9 | | import os
+10 | | import tempfile
+11 | | import threading
+12 | | import time
+13 | | import uuid
+14 | | from concurrent.futures import ThreadPoolExecutor, as_completed
+15 | | from datetime import UTC, datetime
+16 | | from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+17 | | from pathlib import Path
+18 | | from urllib.parse import parse_qs, urlsplit
+19 | | from .document_search import DocumentIndex
+20 | |
+21 | | from .client_registry import reconcile_clients
+22 | | from .client_sources import SourceError, load_source
+23 | | from .drive_organizer import DriveClient, build_plan, execute_plan
+24 | | from .link_decisions import DecisionStore, apply_decisions
+   | |__________________________________________________________^
+25 |
+26 |   STATIC = Path(__file__).with_name("dashboard_static")
+   |
+help: Organize imports
+   |
+2  | from __future__ import annotations
+   - from .analytics_panel import build_analytics
+3  |
+--------------------------------------------------------------------------------
+17 | from urllib.parse import parse_qs, urlsplit
+   - from .document_search import DocumentIndex
+18 |
+19 + from .analytics_panel import build_analytics
+20 | from .client_registry import reconcile_clients
+21 | from .client_sources import SourceError, load_source
+22 + from .document_search import DocumentIndex
+23 | from .drive_organizer import DriveClient, build_plan, execute_plan
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/smart_folder/document_search.py:2:1
+  |
+1 |   """Compatibility adapter for the pilot portal; portable core lives in documenta_works."""
+2 | / from pathlib import Path
+3 | | from documenta_works.catalog import DocumentIndex as _DocumentIndex, normalize, phrase_in, TOPICS
+  | |_________________________________________________________________________________________________^
+4 |   DATA = Path(__file__).with_name("panel_data")
+  |
+help: Organize imports
+  |
+2 | from pathlib import Path
+  - from documenta_works.catalog import DocumentIndex as _DocumentIndex, normalize, phrase_in, TOPICS
+3 +
+4 + from documenta_works.catalog import TOPICS, normalize, phrase_in
+5 + from documenta_works.catalog import DocumentIndex as _DocumentIndex
+6 +
+7 | DATA = Path(__file__).with_name("panel_data")
+  |
+
+F401 [*] `documenta_works.catalog.normalize` imported but unused
+ --> src/smart_folder/document_search.py:3:70
+  |
+1 | """Compatibility adapter for the pilot portal; portable core lives in documenta_works."""
+2 | from pathlib import Path
+3 | from documenta_works.catalog import DocumentIndex as _DocumentIndex, normalize, phrase_in, TOPICS
+  |                                                                      ^^^^^^^^^
+4 | DATA = Path(__file__).with_name("panel_data")
+  |
+help: Remove unused import
+  |
+2 | from pathlib import Path
+  - from documenta_works.catalog import DocumentIndex as _DocumentIndex, normalize, phrase_in, TOPICS
+3 + from documenta_works.catalog import DocumentIndex as _DocumentIndex
+4 | DATA = Path(__file__).with_name("panel_data")
+  |
+
+F401 [*] `documenta_works.catalog.phrase_in` imported but unused
+ --> src/smart_folder/document_search.py:3:81
+  |
+1 | """Compatibility adapter for the pilot portal; portable core lives in documenta_works."""
+2 | from pathlib import Path
+3 | from documenta_works.catalog import DocumentIndex as _DocumentIndex, normalize, phrase_in, TOPICS
+  |                                                                                 ^^^^^^^^^
+4 | DATA = Path(__file__).with_name("panel_data")
+  |
+help: Remove unused import
+  |
+2 | from pathlib import Path
+  - from documenta_works.catalog import DocumentIndex as _DocumentIndex, normalize, phrase_in, TOPICS
+3 + from documenta_works.catalog import DocumentIndex as _DocumentIndex
+4 | DATA = Path(__file__).with_name("panel_data")
+  |
+
+F401 [*] `documenta_works.catalog.TOPICS` imported but unused
+ --> src/smart_folder/document_search.py:3:92
+  |
+1 | """Compatibility adapter for the pilot portal; portable core lives in documenta_works."""
+2 | from pathlib import Path
+3 | from documenta_works.catalog import DocumentIndex as _DocumentIndex, normalize, phrase_in, TOPICS
+  |                                                                                            ^^^^^^
+4 | DATA = Path(__file__).with_name("panel_data")
+  |
+help: Remove unused import
+  |
+2 | from pathlib import Path
+  - from documenta_works.catalog import DocumentIndex as _DocumentIndex, normalize, phrase_in, TOPICS
+3 + from documenta_works.catalog import DocumentIndex as _DocumentIndex
+4 | DATA = Path(__file__).with_name("panel_data")
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_agent_assistant_setup.py:1:1
+  |
+1 | / import json
+2 | | import pytest
+3 | | from documenta_works.paths import resolve_paths
+4 | | from documenta_works.wizard import run_setup
+  | |____________________________________________^
+help: Organize imports
+  |
+1 | import json
+2 +
+3 | import pytest
+4 +
+5 | from documenta_works.paths import resolve_paths
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_agent_assistants.py:1:1
+  |
+1 | / import json
+2 | | import subprocess
+3 | | import tomllib
+4 | | from pathlib import Path
+5 | | import pytest
+6 | | from documenta_works.assistants import prepare_integration, detect_assistants
+7 | | from documenta_works.paths import resolve_paths
+8 | | from documenta_works.preflight import inspect_environment
+  | |_________________________________________________________^
+help: Organize imports
+  |
+4 | from pathlib import Path
+5 +
+6 | import pytest
+  - from documenta_works.assistants import prepare_integration, detect_assistants
+7 +
+8 + from documenta_works.assistants import detect_assistants, prepare_integration
+9 | from documenta_works.paths import resolve_paths
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_agent_auto_integrate.py:1:1
+  |
+1 | / from pathlib import Path
+2 | | import subprocess
+3 | | import pytest
+4 | | from documenta_works.paths import resolve_paths
+5 | | from documenta_works.assistants import auto_integrate
+  | |_____________________________________________________^
+help: Organize imports
+  |
+1 + import subprocess
+2 | from pathlib import Path
+  - import subprocess
+3 +
+4 | import pytest
+  - from documenta_works.paths import resolve_paths
+5 +
+6 | from documenta_works.assistants import auto_integrate
+7 + from documenta_works.paths import resolve_paths
+8 |
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_agent_cli.py:1:1
+  |
+1 | / import subprocess
+2 | | from pathlib import Path
+3 | | import pytest
+4 | | from documenta_works.wizard import run_steps
+5 | | from documenta_works.cli import main
+6 | | from documenta_works.doctor import probe_mcp
+  | |____________________________________________^
+help: Organize imports
+  |
+2 | from pathlib import Path
+3 +
+4 | import pytest
+  - from documenta_works.wizard import run_steps
+5 +
+6 | from documenta_works.cli import main
+7 | from documenta_works.doctor import probe_mcp
+8 + from documenta_works.wizard import run_steps
+9 |
+  |
+
+F401 [*] `subprocess` imported but unused
+ --> tests/test_agent_cli.py:1:8
+  |
+1 | import subprocess
+  |        ^^^^^^^^^^
+2 | from pathlib import Path
+3 | import pytest
+  |
+help: Remove unused import: `subprocess`
+  |
+  - import subprocess
+1 | from pathlib import Path
+  |
+
+F401 [*] `pytest` imported but unused
+ --> tests/test_agent_cli.py:3:8
+  |
+1 | import subprocess
+2 | from pathlib import Path
+3 | import pytest
+  |        ^^^^^^
+4 | from documenta_works.wizard import run_steps
+5 | from documenta_works.cli import main
+  |
+help: Remove unused import: `pytest`
+  |
+2 | from pathlib import Path
+  - import pytest
+3 | from documenta_works.wizard import run_steps
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_agent_drive.py:1:1
+  |
+1 | / import io
+2 | | from urllib.error import HTTPError, URLError
+3 | | import pytest
+4 | | from documenta_works.drive import DriveClient, DriveError, parse_root
+  | |_____________________________________________________________________^
+help: Organize imports
+  |
+2 | from urllib.error import HTTPError, URLError
+3 +
+4 | import pytest
+5 +
+6 | from documenta_works.drive import DriveClient, DriveError, parse_root
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_agent_installer.py:1:1
+  |
+1 | / import importlib.util
+2 | | import json
+3 | | from pathlib import Path
+4 | | import pytest
+5 | | import hashlib
+6 | | from types import SimpleNamespace
+  | |_________________________________^
+help: Organize imports
+  |
+1 + import hashlib
+2 | import importlib.util
+3 | import json
+4 | from pathlib import Path
+  - import pytest
+  - import hashlib
+5 | from types import SimpleNamespace
+6 |
+7 + import pytest
+8 +
+9 |
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_agent_mcp.py:1:1
+  |
+1 | / import json
+2 | | import os
+3 | | import sys
+4 | | import pytest
+5 | | import anyio
+6 | | from mcp import ClientSession, StdioServerParameters
+7 | | from mcp.client.stdio import stdio_client
+8 | | from documenta_works.mcp_server import create_server
+  | |____________________________________________________^
+help: Organize imports
+   |
+3  | import sys
+4  +
+5  + import anyio
+6  | import pytest
+   - import anyio
+7  | from mcp import ClientSession, StdioServerParameters
+8  | from mcp.client.stdio import stdio_client
+9  +
+10 | from documenta_works.mcp_server import create_server
+   |
+
+F401 [*] `json` imported but unused
+ --> tests/test_agent_mcp.py:1:8
+  |
+1 | import json
+  |        ^^^^
+2 | import os
+3 | import sys
+  |
+help: Remove unused import: `json`
+  |
+  - import json
+1 | import os
+  |
+
+F401 [*] `os` imported but unused
+ --> tests/test_agent_mcp.py:2:8
+  |
+1 | import json
+2 | import os
+  |        ^^
+3 | import sys
+4 | import pytest
+  |
+help: Remove unused import: `os`
+  |
+1 | import json
+  - import os
+2 | import sys
+  |
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+  --> tests/test_agent_mcp.py:20:9
+   |
+18 |       )
+19 |       with anyio.fail_after(15):
+20 | /         async with stdio_client(params) as (read, write):
+21 | |             async with ClientSession(read, write) as session:
+   | |_____________________________________________________________^
+22 |                   await session.initialize()
+23 |                   tools = (await session.list_tools()).tools
+   |
+help: Combine `with` statements
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_agent_portability.py:1:1
+  |
+1 | / import json
+2 | | import os
+3 | | import subprocess
+4 | | import sys
+5 | | from pathlib import Path
+6 | |
+7 | | from documenta_works.catalog import DocumentIndex
+8 | | from documenta_works.paths import resolve_paths, context_key
+  | |____________________________________________________________^
+help: Organize imports
+  |
+7 | from documenta_works.catalog import DocumentIndex
+  - from documenta_works.paths import resolve_paths, context_key
+8 + from documenta_works.paths import context_key, resolve_paths
+9 |
+  |
+
+PLW1510 `subprocess.run` without explicit `check` argument
+  --> tests/test_agent_portability.py:41:12
+   |
+39 |         package, tmp_path / "documenta_works", ignore=shutil.ignore_patterns("__pycache__")
+40 |     )
+41 |     proc = subprocess.run(
+   |            ^^^^^^^^^^^^^^
+42 |         [
+43 |             sys.executable,
+   |
+help: Add explicit `check=False`
+   |
+47 |         ],
+   -         cwd=tmp_path,
+48 +         check=False, cwd=tmp_path,
+49 |         env={"PATH": os.environ["PATH"]},
+   |
+note: This suggestion may be incorrect or produce invalid syntax. It requires manual review and cannot be applied automatically
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_agent_product_e2e.py:1:1
+   |
+ 1 | / import importlib.util
+ 2 | | import json
+ 3 | | import subprocess
+ 4 | | from pathlib import Path
+ 5 | | import pytest
+ 6 | | from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+ 7 | | from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
+ 8 | | from documenta_works import __version__
+ 9 | | from documenta_works.paths import resolve_paths, context_key
+10 | | from documenta_works.bootstrap import install_update, active_release, uninstall_owned
+11 | | from documenta_works.release import canonical_manifest, ReleaseError
+12 | | from documenta_works.wizard import run_setup
+13 | | from documenta_works.profiles import install_profile
+   | |____________________________________________________^
+14 |
+15 |   ROOT = Path(__file__).resolve().parents[1]
+   |
+help: Organize imports
+   |
+4  | from pathlib import Path
+5  +
+6  | import pytest
+7  | from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+8  | from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
+9  +
+10 | from documenta_works import __version__
+   - from documenta_works.paths import resolve_paths, context_key
+   - from documenta_works.bootstrap import install_update, active_release, uninstall_owned
+   - from documenta_works.release import canonical_manifest, ReleaseError
+11 + from documenta_works.bootstrap import active_release, install_update, uninstall_owned
+12 + from documenta_works.paths import context_key, resolve_paths
+13 + from documenta_works.profiles import install_profile
+14 + from documenta_works.release import ReleaseError, canonical_manifest
+15 | from documenta_works.wizard import run_setup
+   - from documenta_works.profiles import install_profile
+16 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_agent_product_e2e.py:48:5
+   |
+47 |   def test_both_entrypoints_select_updated_release_and_block_corruption(tmp_path):
+48 | /     import os
+49 | |     import sys
+50 | |     import shutil
+   | |_________________^
+51 |
+52 |       source = tmp_path / "source"
+   |
+help: Organize imports
+   |
+48 |     import os
+49 +     import shutil
+50 |     import sys
+   -     import shutil
+51 |
+   |
+
+PLW1510 `subprocess.run` without explicit `check` argument
+  --> tests/test_agent_product_e2e.py:81:18
+   |
+79 |     env = dict(os.environ, HOME=str(home), PYTHONPATH=str(ROOT / "src"))
+80 |     for args, expected in (([], "UPDATED_SYNTHETIC_CLI"), (["mcp"], "UPDATED_SYNTHETIC_MCP")):
+81 |         result = subprocess.run(
+   |                  ^^^^^^^^^^^^^^
+82 |             [sys.executable, "-B", "-m", "documenta_works.bootstrap", *args],
+83 |             env=env,
+   |
+help: Add explicit `check=False`
+   |
+82 |             [sys.executable, "-B", "-m", "documenta_works.bootstrap", *args],
+   -             env=env,
+83 +             check=False, env=env,
+84 |             capture_output=True,
+   |
+note: This suggestion may be incorrect or produce invalid syntax. It requires manual review and cannot be applied automatically
+
+PLW1510 `subprocess.run` without explicit `check` argument
+  --> tests/test_agent_product_e2e.py:91:18
+   |
+89 |     (directory / "documenta_works/cli.py").write_text("corrupted")
+90 |     for args in ([], ["mcp"]):
+91 |         result = subprocess.run(
+   |                  ^^^^^^^^^^^^^^
+92 |             [sys.executable, "-B", "-m", "documenta_works.bootstrap", *args],
+93 |             env=env,
+   |
+help: Add explicit `check=False`
+   |
+92 |             [sys.executable, "-B", "-m", "documenta_works.bootstrap", *args],
+   -             env=env,
+93 +             check=False, env=env,
+94 |             capture_output=True,
+   |
+note: This suggestion may be incorrect or produce invalid syntax. It requires manual review and cannot be applied automatically
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_agent_profiles.py:1:1
+  |
+1 | / import json
+2 | | import subprocess
+3 | | from pathlib import Path
+4 | | import pytest
+5 | | from documenta_works.profiles import render_profile, install_profile, validate_profile, ProfileError
+6 | | from documenta_works.preflight import inspect_environment
+  | |_________________________________________________________^
+help: Organize imports
+  |
+3 | from pathlib import Path
+4 +
+5 | import pytest
+  - from documenta_works.profiles import render_profile, install_profile, validate_profile, ProfileError
+6 +
+7 | from documenta_works.preflight import inspect_environment
+8 + from documenta_works.profiles import ProfileError, install_profile, render_profile, validate_profile
+9 |
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_agent_release.py:1:1
+   |
+ 1 | / import hashlib
+ 2 | | import json
+ 3 | | import zipfile
+ 4 | | from pathlib import Path
+ 5 | |
+ 6 | | import pytest
+ 7 | | from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+ 8 | | from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
+ 9 | |
+10 | | from documenta_works.release import verify_release, activate_release, ReleaseError
+   | |__________________________________________________________________________________^
+help: Organize imports
+   |
+9  |
+   - from documenta_works.release import verify_release, activate_release, ReleaseError
+10 + from documenta_works.release import ReleaseError, activate_release, verify_release
+11 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_agent_sync_access.py:1:1
+  |
+1 | / import json
+2 | | from pathlib import Path
+3 | | import pytest
+4 | | from documenta_works.sync import sync_inventory
+5 | | from documenta_works.search import AuthorizedSearch
+6 | | from documenta_works.drive import DriveError
+  | |____________________________________________^
+7 |
+8 |   FOLDER = "application/vnd.google-apps.folder"
+  |
+help: Organize imports
+  |
+2 | from pathlib import Path
+3 +
+4 | import pytest
+  - from documenta_works.sync import sync_inventory
+5 +
+6 + from documenta_works.drive import DriveError
+7 | from documenta_works.search import AuthorizedSearch
+  - from documenta_works.drive import DriveError
+8 + from documenta_works.sync import sync_inventory
+9 |
+  |
+
+F401 [*] `pathlib.Path` imported but unused
+ --> tests/test_agent_sync_access.py:2:21
+  |
+1 | import json
+2 | from pathlib import Path
+  |                     ^^^^
+3 | import pytest
+4 | from documenta_works.sync import sync_inventory
+  |
+help: Remove unused import: `pathlib.Path`
+  |
+1 | import json
+  - from pathlib import Path
+2 | import pytest
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_agent_uninstall.py:1:1
+  |
+1 | / from test_agent_release import bundle
+2 | | from documenta_works.release import activate_release
+3 | | from documenta_works.uninstall import uninstall
+  | |_______________________________________________^
+help: Organize imports
+  |
+1 | from test_agent_release import bundle
+2 +
+3 | from documenta_works.release import activate_release
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_document_search.py:1:1
+  |
+1 | / import json
+2 | | from smart_folder.document_search import DocumentIndex
+  | |______________________________________________________^
+help: Organize imports
+  |
+1 | import json
+2 +
+3 | from smart_folder.document_search import DocumentIndex
+  |
+
+Found 78 errors.
+[*] 52 fixable with `--fix` (1 unsafe fix available with `--fix --unsafe-fixes`).

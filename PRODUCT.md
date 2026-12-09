@@ -1,0 +1,5 @@
+# Documenta Works
+
+Agente/MCP local para profissionais que precisam encontrar documentos no Google Drive com a própria conta. O produto inventaria metadados da raiz escolhida, valida acesso atual antes de responder e fornece nomes, caminhos, datas e links. Lê Google Docs sob demanda e oferece busca semântica com embeddings multilíngues locais, índice criptografado e releitura das fontes autorizadas. Não altera documentos. Kiro, Codex e Claude Code usam o mesmo núcleo MCP. O chat no navegador da versão 0.5.0 começa pelo Kiro via ACP; Claude e Codex são etapas futuras para essa interface; aprovação da IA e consentimento Google pertencem ao usuário.
+
+O instalador é por usuário e mantém runtime isolado, atualização conservadora, cofre nativo e registros operacionais com retenção de 30 dias. A TI pode provisionar um cliente OAuth Desktop no pacote. A nova tela de configuração deve reduzir comandos/copiar caminhos, mostrar próximos passos honestos e manter o processo local. Login Google real e homologação Windows das alterações ainda dependem do ambiente do cliente.

@@ -1,0 +1,1 @@
+Templates com marcadores, não perfis instaláveis. A CLI gera v2 com os caminhos do runtime/contexto do usuário. V3 é proposta documental; bloqueada pelo código até homologação. Nenhum perfil pessoal é substituído.

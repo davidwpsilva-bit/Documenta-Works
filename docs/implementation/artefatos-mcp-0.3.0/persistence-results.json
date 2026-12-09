@@ -1,0 +1,13 @@
+{
+  "version": "0.3.0",
+  "installedRuntimeNewProcessLoadsSavedState": true,
+  "noAutomaticGoogleLoginOrScan": true,
+  "closeResponseComplete": true,
+  "uninstallRemovesOwnGlobalEntryAgentShortcut": true,
+  "personalSettingsAndOtherMcpPreserved": true,
+  "savedContextAndInventoryByteIdentical": true,
+  "runtimeRetained": true,
+  "realReboot": false,
+  "googleOAuth": false,
+  "nativeWindows": false
+}

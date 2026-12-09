@@ -1,0 +1,81 @@
+# Árvore de artefatos gerados nos HOMEs isolados (sem runtimes/venv binários)
+
+## HOME isolado
+/tmp/dw teste acentuação 6Agcy9/HOME isolado/.config
+/tmp/dw teste acentuação 6Agcy9/HOME isolado/.config/documenta-works
+/tmp/dw teste acentuação 6Agcy9/HOME isolado/.config/documenta-works/install.json
+/tmp/dw teste acentuação 6Agcy9/HOME isolado/.local/bin
+/tmp/dw teste acentuação 6Agcy9/HOME isolado/.local/bin/documenta-works
+### runtimes (nomes dos dirs):
+runtimes/0.2.3-zf0ly7s9
+
+## HOME atualização
+/tmp/dw teste acentuação 6Agcy9/HOME atualização/.config
+/tmp/dw teste acentuação 6Agcy9/HOME atualização/.config/documenta-works
+/tmp/dw teste acentuação 6Agcy9/HOME atualização/.config/documenta-works/config.json
+/tmp/dw teste acentuação 6Agcy9/HOME atualização/.config/documenta-works/install.json
+/tmp/dw teste acentuação 6Agcy9/HOME atualização/.local/bin
+/tmp/dw teste acentuação 6Agcy9/HOME atualização/.local/bin/documenta-works
+### runtimes (nomes dos dirs):
+runtimes/0.2.1-prioroldr
+runtimes/0.2.3-zcwqw4pq
+
+## HOME integrações
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-claude-code
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-claude-code/CLAUDE.md
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-claude-code/CLAUDE.owned
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-claude-code/GUIA-INSTALACAO.md
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-claude-code/GUIA-INSTALACAO.owned
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-claude-code/.mcp.json
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-claude-code/.mcp.owned
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-codex
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-codex/AGENTS.md
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-codex/AGENTS.owned
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-codex/.codex
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-codex/.codex/config.owned
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-codex/.codex/config.toml
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-codex/GUIA-INSTALACAO.md
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace-codex/GUIA-INSTALACAO.owned
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace/.kiro
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace/.kiro/agents
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace/.kiro/agents/documenta-works.json
+/tmp/dw teste acentuação 6Agcy9/HOME integrações/.config/documenta-works/workspace/.kiro/agents/documenta-works.owned
+### runtimes (nomes dos dirs):
+
+## HOME falha deps
+/tmp/dw teste acentuação 6Agcy9/HOME falha deps/.config
+/tmp/dw teste acentuação 6Agcy9/HOME falha deps/.config/documenta-works
+/tmp/dw teste acentuação 6Agcy9/HOME falha deps/.config/documenta-works/config.json
+/tmp/dw teste acentuação 6Agcy9/HOME falha deps/.config/documenta-works/install.json
+/tmp/dw teste acentuação 6Agcy9/HOME falha deps/.local/bin
+/tmp/dw teste acentuação 6Agcy9/HOME falha deps/.local/bin/documenta-works
+### runtimes (nomes dos dirs):
+runtimes/0.2.1-prioroldr
+runtimes/0.2.3-57agr9j3
+
+## HOME downgrade
+/tmp/dw teste acentuação 6Agcy9/HOME downgrade/.config
+/tmp/dw teste acentuação 6Agcy9/HOME downgrade/.config/documenta-works
+/tmp/dw teste acentuação 6Agcy9/HOME downgrade/.config/documenta-works/install.json
+/tmp/dw teste acentuação 6Agcy9/HOME downgrade/.local/bin
+/tmp/dw teste acentuação 6Agcy9/HOME downgrade/.local/bin/documenta-works
+### runtimes (nomes dos dirs):
+runtimes/99.0.0-future
+
+## HOME simultâneo
+/tmp/dw teste acentuação 6Agcy9/HOME simultâneo/.config
+/tmp/dw teste acentuação 6Agcy9/HOME simultâneo/.config/documenta-works
+/tmp/dw teste acentuação 6Agcy9/HOME simultâneo/.config/documenta-works/.install.lock
+### runtimes (nomes dos dirs):
+
+## HOME lançador alterado
+/tmp/dw teste acentuação 6Agcy9/HOME lançador alterado/.config
+/tmp/dw teste acentuação 6Agcy9/HOME lançador alterado/.config/documenta-works
+/tmp/dw teste acentuação 6Agcy9/HOME lançador alterado/.config/documenta-works/install.json
+/tmp/dw teste acentuação 6Agcy9/HOME lançador alterado/.local/bin
+/tmp/dw teste acentuação 6Agcy9/HOME lançador alterado/.local/bin/documenta-works
+### runtimes (nomes dos dirs):
+runtimes/0.2.1-prioroldr

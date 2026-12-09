@@ -1,0 +1,3 @@
+find_documents: access_unverified=True leaked_synthetic_name=False traceback=False
+list_clients: access_unverified=True leaked_synthetic_name=False traceback=False
+inventory_status: access_unverified=True leaked_synthetic_name=False traceback=False
