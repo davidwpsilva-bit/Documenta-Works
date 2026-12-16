@@ -1,5 +1,13 @@
-# Documenta Works
+# Documenta Works (`0.7.5`)
 
-Agente/MCP local para profissionais que precisam encontrar documentos no Google Drive com a própria conta. O produto inventaria metadados da raiz escolhida, valida acesso atual antes de responder e fornece nomes, caminhos, datas e links. Lê Google Docs sob demanda e oferece busca semântica com embeddings multilíngues locais, índice criptografado e releitura das fontes autorizadas. Não altera documentos. Kiro, Codex e Claude Code usam o mesmo núcleo MCP. O chat no navegador da versão 0.5.0 começa pelo Kiro via ACP; Claude e Codex são etapas futuras para essa interface; aprovação da IA e consentimento Google pertencem ao usuário.
+Aplicação local (Desktop Electron + servidor HTTP `127.0.0.1` + servidor MCP `stdio`) para pesquisar documentos autorizados no **Google Drive** com a própria conta do usuário e obter respostas com fontes verificáveis.
 
-O instalador é por usuário e mantém runtime isolado, atualização conservadora, cofre nativo e registros operacionais com retenção de 30 dias. A TI pode provisionar um cliente OAuth Desktop no pacote. A nova tela de configuração deve reduzir comandos/copiar caminhos, mostrar próximos passos honestos e manter o processo local. Login Google real e homologação Windows das alterações ainda dependem do ambiente do cliente.
+## O que a versão atual faz
+
+- **Sincroniza metadados incrementalmente** via Google Drive Changes API (por pasta única, seleção explícita de até 100 pastas ou raízes virtuais, incluindo Shared Drives), com checkpoints retomáveis e promoção atômica.
+- **Extrai texto sob demanda em memória** de 11 formatos (Google Docs, Sheets, Slides, PDF com fallback `pypdf` e OCR local, DOCX, XLSX, PPTX, Markdown, TXT, CSV até 128 MiB em streaming e JSON).
+- **Indexa e busca semanticamente no dispositivo** com embeddings multilíngues ONNX locais (`paraphrase-multilingual-MiniLM-L12-v2`, 384d, FastEmbed `0.7.4`), índice vetorial criptografado com **AES-256-GCM** (`semantic-index.enc`, zero texto persistido), pontuação híbrida (cosseno + bônus lexical de título/caminho) e dupla checagem ao vivo de permissões (ACL) + SHA-256 dos trechos.
+- **Responde no Chat Web e via MCP** integrando **Codex CLI**, **Claude Code CLI** e **Kiro CLI (ACP)** em modo efêmero zero-tool no chat e via servidor MCP global (`6` ferramentas auditadas) nos clientes instalados.
+- **Opera 100% em modo somente leitura no Drive**, com OAuth2 Desktop PKCE, cofre nativo do sistema operacional (sem fallback em texto puro) e trilha de auditoria local sem PII com retenção de 30 dias.
+
+Consulte [README.md](README.md), [docs/PROJETO-DOCUMENTA-WORKS.md](docs/PROJETO-DOCUMENTA-WORKS.md) e [docs/MOTOR-DE-BUSCA.md](docs/MOTOR-DE-BUSCA.md) para os detalhes completos do código e do motor de busca.
